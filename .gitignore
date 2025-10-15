@@ -1,5 +1,1 @@
-(date-formatter.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-```ts
-
-```
+Nothing should be ignored in this case, as the added files (`backup_script.sh` and `test_file.txt`) are regular source/config files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
