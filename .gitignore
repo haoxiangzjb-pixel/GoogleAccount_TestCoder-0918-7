@@ -1,15 +1,15 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Dependencies
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
 # Environment
 .env
@@ -19,4 +19,14 @@ zig-out/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Dependencies
+.venv/
+venv/
 ```
