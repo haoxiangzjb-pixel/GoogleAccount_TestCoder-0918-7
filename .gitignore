@@ -1,5 +1,5 @@
-(date-format.pipe.ts is a source file, so no .gitignore content needed)
-
-```ts
+```yaml
+# Deployment and configuration
+nginx-deployment.yaml
 
 ```
