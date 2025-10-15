@@ -1,54 +1,39 @@
 ```
-# OCaml specific
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.exe
-*.out
-*.o
-*.a
-*.so
-*.dll
-*.dylib
+# Compiled files
+*.m
 
-# Build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
 # Coverage
-_coverage/
+coverage/
 htmlcov/
 .coverage
-
-# Virtual environments (if any Python dependencies)
-.venv/
-venv/
-__pycache__/
-*.pyc
-
-# Node.js (if any JS dependencies)
-node_modules/
-
-# Temporary files
-*.tmp
-*.temp
 
 # Compressed files
 *.zip
