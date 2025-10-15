@@ -1,19 +1,16 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Groovy temporary files
+*.groovy~
 
-# Dependencies
-.venv/
-venv/
-node_modules/
+# Backup files
+*~
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -23,22 +20,19 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 *.egg-info/
-.eggs/
-
-# System files
-.DS_Store
-Thumbs.db
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
