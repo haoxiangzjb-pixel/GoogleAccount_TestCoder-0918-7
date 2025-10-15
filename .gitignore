@@ -1,4 +1,28 @@
 ```
-# GraphQL schema files (if generated)
-schema.graphql
+# Compiled and build artifacts
+*.fsx
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
