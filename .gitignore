@@ -1,32 +1,32 @@
 ```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-*.rds
-*.RData.save
+# Zig build artifacts
+zig-cache/
+zig-out/
 
-# Images and plots (if generated)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
+# Compiled binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temporary files
+# Dependencies
+.zig/
+zig-*/
+
+# Logs and temp files
+*.log
 *.tmp
-*~
-.swp
-.swo
+*.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
-.env.
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.env.*
 ```
