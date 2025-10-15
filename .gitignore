@@ -1,50 +1,17 @@
 ```
-# Kubernetes/Docker artifacts
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.pl~
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-
-# Logs
-*.log
-logs/
+# Logs and temp files
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-.mypy_cache/
 ```
