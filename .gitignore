@@ -1,3 +1,36 @@
-(random_email_script_789456.pl is a Perl source file, which should not be ignored)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-(empty — output nothing)
+# Temporary/filtered data files
+*filtered_data_*.py
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
+```
