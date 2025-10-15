@@ -1,4 +1,9 @@
 ```
-# Assembly files
-*.asm
+# Environment files
+.env
+.env.local
+*.env.*
+
+# JSON files that might be generated/config
+c081255a841f77f3.json
 ```
