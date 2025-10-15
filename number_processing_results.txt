@@ -1,0 +1,7 @@
+Original numbers: [1; -2; 3; 4; -5; 6; 7; -8; 9; 10]
+Sum: 25
+Average: 2.50
+Maximum: 10
+Minimum: -8
+Squared numbers: [1; 4; 9; 16; 25; 36; 49; 64; 81; 100]
+Count of positive numbers: 7
