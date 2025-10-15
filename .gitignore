@@ -1,3 +1,45 @@
-(random_email_script_789456.pl is a Perl source file, which should not be ignored)
+```
+# Compiled Haskell files
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
 
-(empty — output nothing)
+# Cabal and Stack build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal-dev/
+*.cabal.prof
+*.cabal.hi
+*.cabal.o
+
+# Stack work directory
+.stack-work/
+
+# HLS (Haskell Language Server) cache
+.hie/
+
+# Vim swap files
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
