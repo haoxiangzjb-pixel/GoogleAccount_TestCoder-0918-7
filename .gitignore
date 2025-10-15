@@ -1,5 +1,11 @@
 ```
-# SQL query files (if they are temporary/intermediate)
-*.sql
-
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```
