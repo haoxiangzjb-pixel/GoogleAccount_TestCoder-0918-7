@@ -1,14 +1,4 @@
 ```
-# Compiled files
-*.bas~
-
-# Backup files
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# JSON response files
+*.json
 ```
