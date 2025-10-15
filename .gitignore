@@ -1,5 +1,32 @@
-(person_class.rb is a source file, so no ignores needed)
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData.save
 
-```ruby
+# Images and plots (if generated)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
 
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# Environment files
+.env
+.env.local
+.env.
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
