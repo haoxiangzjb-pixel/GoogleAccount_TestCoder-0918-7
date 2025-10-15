@@ -1,1 +1,37 @@
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mex
+*.mexw64
+*.mexa64
+*.oct
+*.so
+*.dll
+*.exe
+
+# Dependencies
+octave-workspace/
+.matlab/
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB/Octave specific
+*.fig
+*.mat
+mexopts.sh
+*.oct
+*.mex*
+```
