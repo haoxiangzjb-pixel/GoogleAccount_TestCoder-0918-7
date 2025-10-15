@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <application>
+        <name>MyApplication</name>
+        <version>1.0.0</version>
+        <environment>production</environment>
+    </application>
+    
+    <database>
+        <host>localhost</host>
+        <port>5432</port>
+        <name>myapp_db</name>
+        <username>dbuser</username>
+        <password>securepassword</password>
+        <maxConnections>20</maxConnections>
+    </database>
+    
+    <server>
+        <host>0.0.0.0</host>
+        <port>8080</port>
+        <sslEnabled>false</sslEnabled>
+        <contextPath>/api</contextPath>
+    </server>
+    
+    <logging>
+        <level>INFO</level>
+        <filePath>/var/log/myapp/app.log</filePath>
+        <maxFileSize>10MB</maxFileSize>
+        <maxBackupFiles>5</maxBackupFiles>
+    </logging>
+    
+    <cache>
+        <enabled>true</enabled>
+        <ttl>3600</ttl>
+        <maxSize>1000</maxSize>
+    </cache>
+    
+    <features>
+        <feature name="authentication" enabled="true"/>
+        <feature name="authorization" enabled="true"/>
+        <feature name="caching" enabled="true"/>
+        <feature name="metrics" enabled="false"/>
+    </features>
+</configuration>

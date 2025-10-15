@@ -1,39 +1,7 @@
-```
-# Assembly files
-*.asm
+```xml
+# XML files that might be generated or temporary
+*.xml
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# If these are config templates, preserve them but ignore generated configs
+!config_template.xml
 ```
