@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'HttpTriggerFunction.cs' is a source code file that should be tracked in version control.
+Nothing should be ignored since the added files are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
