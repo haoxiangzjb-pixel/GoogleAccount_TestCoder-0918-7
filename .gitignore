@@ -1,1 +1,39 @@
-Nothing should be ignored in this case. The added file 'GqXkV6G5Yx.swift' is a source code file (Swift file) and based on rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, the output should be empty.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+
+# Temporary files
+*.tmp
+*.temp
+*.backup
+
+# Editor files
+*.swp
+*.swo
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# LaTeX-specific directories
+_build/
+_output/
+```
