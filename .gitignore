@@ -1,72 +1,50 @@
 ```
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Virtual environments
-venv/
+node_modules/
 .venv/
-env/
-.ENV/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
-.eggs/
-.installed.cfg
-*.egg
-
-# Environment variables
-.env
-.env.local
-*.env*
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Coverage
-.coverage
-htmlcov/
-.coverage.*
-coverage.xml
-*.coverage.*
-
-# MyPy
+venv/
+__pycache__/
 .mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest
 .pytest_cache/
+target/
+.gradle/
 
-# Build artifacts
-*.so
+# Compiled and build artifacts
+*.pyc
+*.class
 *.o
+*.exe
+*.dll
+*.so
 *.a
 *.obj
 *.out
-*.exe
-*.dll
-*.dylib
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
