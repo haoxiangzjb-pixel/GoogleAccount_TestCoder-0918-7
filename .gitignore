@@ -1,61 +1,97 @@
-```
-# VBA specific ignores
-*.vba~
+```yaml
+# Configuration and deployment files
+*.yml
+*.yaml
 
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+# Environment and secrets
+.env
+.env.local
+.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
+*.temp
+
+# Editor files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.nyc_output/
+coverage/
+
+# Build outputs
+dist/
+build/
+target/
+out/
+_output/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+env.bak/
+venv.bak/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Git
+.git/
+!.gitignore
+
+# Compression
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
 *.7z
 *.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.zst
 *.lz4
 *.lzh
@@ -63,7 +99,4 @@ htmlcov/
 *.arj
 *.rpm
 *.deb
-*.Z
-*.lz
-*.lzo
 ```
