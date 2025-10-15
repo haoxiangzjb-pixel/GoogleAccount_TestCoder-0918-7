@@ -1,26 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mex
-*.mexw64
-*.mexa64
-*.oct
-*.so
-*.dll
-*.exe
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
 
 # Dependencies
-octave-workspace/
-.matlab/
-*.mat
-*.fig
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+node_modules/
 
 # Editors
 .vscode/
@@ -28,10 +16,24 @@ octave-workspace/
 *.swp
 *.swo
 
-# MATLAB/Octave specific
-*.fig
-*.mat
-mexopts.sh
-*.oct
-*.mex*
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
 ```
