@@ -1,0 +1,21 @@
+---
+- name: Restart Service Playbook
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart the specified service
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: restarted
+      notify: Verify service status
+
+    - name: Ensure service is enabled
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        enabled: yes
+
+  handlers:
+    - name: Verify service status
+      systemd:
+        name: "{{ service_name | default('apache2') }}"
+        state: started
