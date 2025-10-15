@@ -1,39 +1,5 @@
-```
-# Configuration files
-*.json
+(service-config.yaml is a source/config file, so no ignores needed)
 
-# Environment files
-.env
-.env.local
-*.env.*
+```yaml
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-env/
-ENV/
-
-# Build directories
-dist/
-build/
-target/
-out/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
