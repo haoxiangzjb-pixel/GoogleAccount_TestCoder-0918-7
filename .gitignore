@@ -1,34 +1,37 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
 
 # Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build directories
-build/
-dist/
-target/
+# Coverage and test reports
+coverage/
+htmlcov/
+.nyc_output/
+*.lcov
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
