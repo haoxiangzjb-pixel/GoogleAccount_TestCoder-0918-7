@@ -1,4 +1,1 @@
-```
-# GraphQL schema
-schema.graphql
-```
+Nothing should be ignored based on the provided file changes, as only a Ruby source file (`factorial_method.rb`) was added without any build artifacts, dependencies, or temporary files.
