@@ -1,1 +1,31 @@
-Nothing should be ignored since only a Swift source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.blif
+*.eblif
+*.sv
+*.v
+
+# Simulation and synthesis outputs
+sim/
+synth/
+out/
+output/
+
+# Temporary files
+*.tmp
+*.bak
+*.~
+*~
+```
+
+Wait, I need to reconsider. The added files are Verilog files (.v), which are source code files, not build artifacts. Looking at the rules again:
+
+6. If the change list contains ONLY source or config files (e.g., `.py`, `.js`, `.java`, `.go`, `.cpp`, `.h`, `.md`, `.txt`, `.json`, `.yml`, `.yaml`, `.toml`, `.cfg`, `.ini`, etc.) and NO build artifacts, dependencies, or temp files — output an EMPTY .gitignore
+
+The files '69c85ecb59d1fb36.v' and 'traffic_light_fsm.v' are Verilog source files, which are source code files similar to .py, .js, etc.
+
+(empty — output nothing)
