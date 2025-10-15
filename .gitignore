@@ -1,70 +1,68 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.aar
-*.so
-*.dll
-*.exe
-*.out
 *.o
 *.obj
+*.out
 
 # Dependencies
-.gradle/
-build/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 dist/
+build/
 target/
+.gradle/
 
-# IDE files
-.idea/
-*.iml
-*.ipr
-*.iws
-.vscode/
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
-*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Python (if mixed project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Node.js (if mixed project)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Java/Kotlin specific
-*.class
-*.jar
-*.war
-*.ear
-*.hprof
-hs_err_pid*
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
