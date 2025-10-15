@@ -1,5 +1,25 @@
-(date-formatter.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```ts
+# Executables
+swap_and_save
 
+# Temporary output files
+swap_output_*.txt
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
