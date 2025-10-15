@@ -1,82 +1,31 @@
 ```
-# Zig compiler and related artifacts
-zig-linux-x86_64-0.13.0/
-temp_zig/
-
-# Compressed archives
-*.tar.xz
-
-# Build artifacts and temp files
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+# Compiled and build artifacts
+*.ex
+*.exs
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+deps/
+_build/
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
+*.log
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-__pycache__/
-*.egg-info/
-
-# Compiled files
-*.class
-*.jar
-*.war
-*.zip
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
+# Mix/Hex specific
+*.beam
+*.ez
+.erlang.cookie
+.rebar3/
+_hex/
 ```
