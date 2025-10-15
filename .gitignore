@@ -1,50 +1,24 @@
 ```
-# Kubernetes/Docker artifacts
-*.yaml
-*.yml
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rbuildignore
 
-# Build artifacts
-dist/
-build/
-target/
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-
-# Logs
-*.log
-logs/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files
 *.tmp
+*.temp
+*~
 
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-.mypy_cache/
 ```
