@@ -1,7 +1,74 @@
-```xml
-# XML files that might be generated or temporary
-*.xml
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
-# If these are config templates, preserve them but ignore generated configs
-!config_template.xml
+# Dependencies
+node_modules/
+venv/
+.venv/
+.gradle/
+target/
+build/
+dist/
+out/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.
+.envrc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Kotlin/Gradle specific
+.gradle/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+!gradle-wrapper.jar
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.
+.envrc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 ```
