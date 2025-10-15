@@ -1,1 +1,30 @@
-Nothing should be ignored since the added file 'UurNU2anLS_math.ml' is a source code file (.ml extension indicates OCaml source code) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Rust/Cargo
+target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# User data files
+user_data_*.txt
+```
