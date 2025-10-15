@@ -1,5 +1,7 @@
-(date-formatter.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
-
-```ts
-
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.adb
 ```
