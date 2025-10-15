@@ -1,25 +1,30 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Configuration files
+*.yml
+*.yaml
 
-# Executables
-swap_and_save
-
-# Temporary output files
-swap_output_*.txt
-
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
+# Backup and temp files
+*~
 *.tmp
+*.bak
 *.swp
+*.swo
 
-# Editors
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
