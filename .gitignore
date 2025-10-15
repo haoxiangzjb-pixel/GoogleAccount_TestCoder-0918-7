@@ -1,9 +1,45 @@
 ```
-# Environment files
+# Docker
+docker-compose-*.yml
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# JSON files that might be generated/config
-c081255a841f77f3.json
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
 ```
