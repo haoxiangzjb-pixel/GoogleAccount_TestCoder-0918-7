@@ -1,35 +1,53 @@
 ```
-# Flutter/Dart specific ignores
-**/build/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.packages
-.pub-cache/
-.pub/
-flutter/ephemeral/
-generated_plugin_registrant.dart
+# Compiled and build artifacts
+*.pl~
 
-# Dependencies
-packages/
-lib/generated/
-
-# Logs
-*.log
-**/logs/
+# Logs and temp files
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-!.env.example
+*.env.*
 
-# Editor specific
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
