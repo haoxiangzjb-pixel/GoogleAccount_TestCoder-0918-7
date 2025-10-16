@@ -1,4 +1,27 @@
 ```
-# Configuration backup files
-config_*.toml
+# Compiled files
+*.pyc
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
