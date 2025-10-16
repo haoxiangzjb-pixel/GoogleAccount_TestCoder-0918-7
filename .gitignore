@@ -1,38 +1,9 @@
 ```
-# R plots and generated files
-Rplots.pdf
-*.RData
-*.Rhistory
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+#Example specific temp file
+tmp.x7PmgQoRIw.erl
 ```
