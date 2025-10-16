@@ -1,30 +1,15 @@
 ```
-# Rust/Cargo
-target/
-Cargo.lock
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.ENV.local
-
-# Temporary files
-*.tmp
-*.temp
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Environment files
-.env
-.env.local
-.env.*
-
-# User data files
-user_data_*.txt
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
