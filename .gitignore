@@ -1,26 +1,33 @@
 ```
-# Temporary/backup files
-*.tmp
-*~
+# Compiled and build artifacts
+*.class
+*.dex
+*.so
+*.aar
+*.apk
 
-# Environment files
+# Dependencies
+.gradle/
+build/
+app/build/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Backup copies
-*~
-*.bak
-*.backup
+*.iml
+*.iws
+*.ipr
 
 # System files
 .DS_Store
