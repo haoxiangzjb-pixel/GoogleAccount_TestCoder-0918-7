@@ -1,7 +1,14 @@
 ```
-# Compiled files
-*.plc
-*.plx
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
+*.tmp
 
 # Logs and temp files
 *.log
@@ -16,11 +23,6 @@
 # Editors
 .vscode/
 .idea/
-
-# Backup files
-*~
-*.bak
-*.backup
 
 # OS generated files
 .DS_Store
