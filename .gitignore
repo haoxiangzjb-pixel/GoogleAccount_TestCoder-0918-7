@@ -1,42 +1,28 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-
-# Dependencies
-build/
-dist/
+# Compiled files
+*.plc
+*.plx
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
+# Backup files
+*~
+*.bak
+*.backup
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
