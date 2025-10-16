@@ -1,0 +1,15 @@
+{
+  "server": {
+    "port": 8080,
+    "host": "localhost",
+    "debug": true
+  }
+}
+EOF > server_config_23488ca2.json
+{
+  "server": {
+    "port": 8080,
+    "host": "localhost",
+    "debug": true
+  }
+}
