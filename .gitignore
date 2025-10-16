@@ -1,6 +1,5 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.exe
@@ -14,8 +13,8 @@ node_modules/
 venv/
 .venv/
 __pycache__/
-dist/
-build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
 
