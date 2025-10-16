@@ -1,11 +1,34 @@
 ```
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.exe
+*.out
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+
+# Dependencies
+_dbuild/
+.opam/
+esy.lock/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OCaml-specific
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
 ```
