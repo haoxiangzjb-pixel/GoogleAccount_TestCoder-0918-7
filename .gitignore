@@ -1,40 +1,5 @@
+(postgres_connect_98234.py is a source file, so no ignores needed)
+
 ```python
-# Compiled and build artifacts
-*.pyc
-__pycache__/
 
-# Dependencies
-.venv/
-venv/
-pip-wheel-metadata/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-*.whl
 ```
