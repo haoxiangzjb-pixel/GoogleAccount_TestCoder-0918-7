@@ -1,4 +1,1 @@
-```
-# Backup and temporary Makefiles
-*Makefile_*
-```
+Nothing should be ignored in this case. The added files are source code files (.v extension for Verilog), which are legitimate project files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
