@@ -1,4 +1,4 @@
 ```
-# Backup and temporary Makefiles
-*Makefile_*
+# Compiled and build artifacts
+*.cr
 ```
