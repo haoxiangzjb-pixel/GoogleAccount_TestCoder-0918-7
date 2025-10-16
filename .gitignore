@@ -1,17 +1,16 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Dart-specific ignores
+.dart_tool/
+.dart_server/
+.buildlog
+.packages
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+pubspec.lock
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -21,18 +20,10 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
