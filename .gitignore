@@ -1,41 +1,11 @@
-```
-# Kotlin compiler distribution
-kotlinc/
-kotlin-compiler.zip
+```yaml
+# YAML files that might contain sensitive data
+*.yml
+*.yaml
 
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-lib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# If these are Ansible playbooks, ignore common Ansible artifacts
+# (uncomment if needed)
+# .vault_pass
+# ansible.log
+# .retry/
 ```
