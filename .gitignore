@@ -1,26 +1,46 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-ebin/
-_build/
+# Compiled files
+*.adb~
 
-# Dependencies
-rebar3/
-erl_crash.dump
+# Backup files
+*~
 
-# Editors
+# Log files
+*.log
+
+# Temp files
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs and temp files
-*.log
-*.tmp
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
