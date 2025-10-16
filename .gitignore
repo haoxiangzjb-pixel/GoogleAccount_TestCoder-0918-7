@@ -1,11 +1,6 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
+# Prolog related compiled files
+*.pl~
 
 # Logs and temp files
 *.log
@@ -20,4 +15,60 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+target/
+.gradle/
+julia-*/
+zig*/
+
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Common binary files
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+
 ```
