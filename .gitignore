@@ -1,18 +1,11 @@
 ```
-# PowerShell session files
-*.ps1
+# Groovy temporary files
+*.groovy
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Logs
+*.log
 ```
