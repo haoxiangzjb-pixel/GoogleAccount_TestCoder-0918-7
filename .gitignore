@@ -1,31 +1,11 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.exs
+# HTML files that appear to be generated/temporary
+*.html
 
-# Dependencies
-deps/
-_build/
-
-# Logs and temp files
-*.log
+# Common temp files
 *.tmp
+*.temp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Mix/Hex specific
-*.beam
-*.ez
-.erlang.cookie
-.rebar3/
-_hex/
+# Logs
+*.log
 ```
