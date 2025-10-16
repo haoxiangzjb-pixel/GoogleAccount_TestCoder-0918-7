@@ -1,40 +1,41 @@
 ```
+# Kotlin compiler distribution
+kotlinc/
+kotlin-compiler.zip
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.jar
+*.class
 *.o
 *.obj
-dist/
-build/
-*.jsx.bak
-*.jsx~
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+lib/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Backup and swap files
-*~
-*.bak
-*.swp
-*.swo
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
