@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored since the added files are only Python source files (.py) which are source code files.
