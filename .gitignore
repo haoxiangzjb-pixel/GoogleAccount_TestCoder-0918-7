@@ -1,38 +1,26 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Compiled files
+*.hi
+*.o
+*.obj
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
+# Environment
+.env
+.env.local
+*.env.*
 ```
