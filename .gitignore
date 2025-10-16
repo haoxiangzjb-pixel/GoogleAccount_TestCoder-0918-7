@@ -2,15 +2,18 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.hi
+*.chi
+*.chs
+*.hcr
+dist/
+build/
 
 # Dependencies
-.nimble/
-nimcache/
+.cabal-sandbox/
+cabal-dev/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
 *.log
@@ -24,5 +27,5 @@ nimcache/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
