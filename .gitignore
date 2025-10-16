@@ -1,36 +1,11 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Compiled files
+*.pl~
 
-# Dependencies
-.venv/
-venv/
-env/
+# Temp files
+*.tmp
+*.swp
 
 # Logs
 *.log
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Distribution
-dist/
-build/
-*.egg-info/
 ```
