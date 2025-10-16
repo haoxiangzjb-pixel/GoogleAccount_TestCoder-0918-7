@@ -1,1 +1,14 @@
-Nothing should be ignored based on the provided file changes. The added file `django_view_klmn92.py` is a Python source file that should be tracked in version control.
+```
+# GraphQL schema files
+*.graphql
+
+# If this is a GraphQL project, common ignores
+node_modules/
+.env
+.env.local
+.vscode/
+.idea/
+*.log
+dist/
+build/
+```
