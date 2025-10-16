@@ -1,13 +1,35 @@
 ```
-#PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.exe
 
-#Logs and temp files
+# Dependencies
+*.m
+*.mat
+*.fig
+*.mdl
+*.slx
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-#System files
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
 .DS_Store
 Thumbs.db
 ```
