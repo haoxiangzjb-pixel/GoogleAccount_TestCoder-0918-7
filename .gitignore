@@ -1,45 +1,5 @@
-```
-# Compiled Haskell files
-*.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
+(image_processing.py and image_script_20251016_051741_2ij80s.py are source code files, no build artifacts, dependencies, or temp files detected)
 
-# Cabal and Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.cabal.prof
-*.cabal.hi
-*.cabal.o
+```python
 
-# Stack work directory
-.stack-work/
-
-# HLS (Haskell Language Server) cache
-.hie/
-
-# Vim swap files
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.tmp
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
