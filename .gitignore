@@ -1,5 +1,13 @@
-(date-format.pipe.ts is a source file, so no .gitignore content needed)
+```
+#PowerShell session files
+*.ps1
 
-```ts
+#Logs and temp files
+*.log
+*.tmp
+*.swp
 
+#System files
+.DS_Store
+Thumbs.db
 ```
