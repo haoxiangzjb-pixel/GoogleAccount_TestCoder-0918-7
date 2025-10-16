@@ -1,13 +1,18 @@
 ```
+# Docker-related
+*.dockerignore
+.dockerenv
+Dockerfile.*
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.exe
-*.dll
 *.so
-*.a
+*.dll
+*.exe
+*.class
 *.out
 
 # Dependencies
@@ -15,11 +20,11 @@ __pycache__/
 venv/
 node_modules/
 target/
+.gradle/
 .mypy_cache/
 .pytest_cache/
-.coverage
-coverage/
-htmlcov/
+dist/
+build/
 
 # Logs and temp files
 *.log
@@ -38,9 +43,14 @@ htmlcov/
 *.swp
 *.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
