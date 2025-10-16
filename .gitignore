@@ -1,12 +1,17 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Configuration files
+*.yml
+*.yaml
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
@@ -16,17 +21,11 @@ env/
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Editors
+.vscode/
+.idea/
 ```
