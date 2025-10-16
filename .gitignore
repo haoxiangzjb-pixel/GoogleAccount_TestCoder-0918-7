@@ -1,6 +1,14 @@
-```gitignore
-# PowerShell files
-*.ps1
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
+
+# Dependencies
+build/
+dist/
 
 # Logs and temp files
 *.log
@@ -11,7 +19,8 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
