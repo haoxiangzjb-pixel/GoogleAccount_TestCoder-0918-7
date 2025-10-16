@@ -1,42 +1,25 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
-*.swp
+*.backup
+*.bak
+*~
+.swp
+.swo
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# System files
-.DS_Store
-Thumbs.db
+.env.*
 ```
