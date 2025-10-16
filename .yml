@@ -1,0 +1,7 @@
+- name: Copy a file
+  hosts: localhost
+  tasks:
+    - name: Copy file
+      copy:
+        src: /path/to/source/file
+        dest: /path/to/destination/file
