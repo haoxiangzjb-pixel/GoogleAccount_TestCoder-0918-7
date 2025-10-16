@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added files (`django_view_abc123.py` and `vgshldibhi.py`) are Python source files, which should not be ignored.
+```
+# Compiled and build artifacts
+*.pp
+
+# Dependencies
+.julia/
+.julia-*/
+zig*/
+target/
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# System files
+.DS_Store
+Thumbs.db
+```
