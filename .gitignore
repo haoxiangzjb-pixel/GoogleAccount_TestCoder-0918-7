@@ -1,24 +1,67 @@
 ```
-# Compiled and build artifacts
-*.o
+# Compiled files
+*.csproj.user
+*.userosscache
+*.suo
+*.user
+*.aps
+*.ncb
 *.obj
-*.out
+*.log
+*.manifest
+*.pch
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.pdb
+*.iobj
+*.ipdb
+*.tlog
+*.res
+*.cache
+*.gpState
+*.cache.DotSettings
+*.DotSettings
+*.pidb
+*.metadata
+*.tmp
+*.temp
 
 # Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+packages/
+bin/
+obj/
+out/
+dist/
+build/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
+.vs/
 .vscode/
 .idea/
+*.swp
+*.swo
 
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.DS_Store
+ehthumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
 ```
