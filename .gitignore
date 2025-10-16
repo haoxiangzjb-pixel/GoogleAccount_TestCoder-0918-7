@@ -1,16 +1,36 @@
 ```
 # Compiled and build artifacts
+*.jar
+*.class
 *.o
 *.obj
-*.out
+*.so
+*.dll
+*.exe
 
 # Dependencies
-vendor/
+.libs/
+lib/
+libs/
 
-# Logs and temp files
-*.log
+# Build directories
+build/
+dist/
+target/
+
+# Gradle
+.gradle/
+.gradle/
+!gradle/
+gradle/
+
+# Temp files
 *.tmp
 *.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -20,5 +40,11 @@ vendor/
 # Editors
 .vscode/
 .idea/
+*.iml
+*.ipr
+*.iws
 
+# OS
+.DS_Store
+Thumbs.db
 ```
