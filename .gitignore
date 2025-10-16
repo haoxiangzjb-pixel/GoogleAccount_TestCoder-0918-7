@@ -1,3 +1,1 @@
-```go
-
-```
+Nothing should be ignored in this case, as only a single Python source file (`hello_l85y0hy8.py`) was added without any build artifacts, dependencies, or temporary files.
