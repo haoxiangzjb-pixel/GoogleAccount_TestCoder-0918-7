@@ -1,38 +1,40 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
+dist/
+build/
+*.jsx.bak
+*.jsx~
 
 # Dependencies
-Pods/
-Carthage/
-.swift-version
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Build directories
-build/
-dist/
 ```
