@@ -1,13 +1,22 @@
 ```
+# R plots and generated files
+Rplots.pdf
+*.RData
+*.Rhistory
+
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
+*.so
+*.dll
+*.exe
 
 # Dependencies
-build/
-dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -18,25 +27,12 @@ dist/
 .vscode/
 .idea/
 
+# System files
+.DS_Store
+Thumbs.db
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
