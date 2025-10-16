@@ -22,32 +22,17 @@ node_modules/
 .vscode/
 .idea/
 
-# Coverage
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
+.coverage
 
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
+# Python cache
+.mypy_cache/
+.pytest_cache/
 
-# Distribution / packaging
-*.egg
-*.tar.gz
-*.whl
+# Distribution artifacts
 dist/
 build/
-*.dist-info/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# System files
-.DS_Store
-Thumbs.db
+*.egg-info/
 ```
