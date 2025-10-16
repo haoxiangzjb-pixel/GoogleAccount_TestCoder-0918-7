@@ -1,5 +1,38 @@
-(service-config.yaml is a source/config file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-```yaml
+# Dependencies
+.venv/
+venv/
+node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
 ```
