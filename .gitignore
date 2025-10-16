@@ -1,56 +1,68 @@
 ```
-# Compiled and build artifacts
+# Build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.venv/
+node_modules/
 venv/
-pip-log.txt
-pipenv/
-requirements.txt.bak
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+.venv/
 .env
 .env.local
 .env.*
 
+# Build directories
+dist/
+build/
+target/
+*.egg-info/
+
 # Editors
 .vscode/
 .idea/
-*.pyc
-*~
-.DS_Store
-Thumbs.db
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.coverage
-htmlcov/
-.mypy_cache/
-.pytest_cache/
-.tox/
-.cover/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-```
 
-Wait, let me reconsider. The added files are just Python source files (`4ema4ekn5c.py`, `pymongo_insert_script.py`), which are regular source code files. There are no build artifacts, dependency directories, or temporary files in the change list.
+# Logs
+*.log
 
-```
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
