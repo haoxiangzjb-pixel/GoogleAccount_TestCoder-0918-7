@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
+```
+# Zig build artifacts and dependencies
+zig-linux-x86_64-0.13.0/
+temp_unpack/zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+
+# Temporary unpack directories
+temp_unpack/
+```
