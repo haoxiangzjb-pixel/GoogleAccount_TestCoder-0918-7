@@ -1,0 +1,38 @@
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.scala
+*.sc
+
+# Dependencies
+lib_managed/
+project/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+```
