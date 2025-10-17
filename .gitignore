@@ -1,53 +1,86 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Zig compiler and related artifacts
+zig-*/
+tmp.*.zig
 
-# Logs and temp files
+# Dependencies and build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# Build directories
+build/
+dist/
+target/
+
+# Temporary and cache files
+tmp/
 *.tmp
+*.temp
+*.cache
 *.swp
+*.swo
 
-# Environment
+# Environment and config
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.hg/
+.svn/
+.wafpickle-*
+build/
+dist/
+*.so
+*.pyc
+*~
+.pytest_cache/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
 ```
+zig.tar.xz
