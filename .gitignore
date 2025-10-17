@@ -1,11 +1,24 @@
-```yaml
-# YAML files that might contain sensitive data
-*.yml
-*.yaml
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-# If these are Ansible playbooks, ignore common Ansible artifacts
-# (uncomment if needed)
-# .vault_pass
-# ansible.log
-# .retry/
+# Dependencies
+target/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
