@@ -1,1 +1,32 @@
-Nothing needs to be ignored since only a source code file (.pl - Perl file) was added without any build artifacts, dependencies, or temporary files.
+```
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment and secrets
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
