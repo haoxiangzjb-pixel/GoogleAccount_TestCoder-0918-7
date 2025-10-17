@@ -1,1 +1,21 @@
-Nothing should be ignored since the added file 'qa4fy4pu.dart' is a source code file (.dart extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+#Temp files
+*.tmp
+*.html.tmp
+tmp.*
+
+#Logs and temporary files
+*.log
+*.swp
+*.swo
+
+#Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+```
