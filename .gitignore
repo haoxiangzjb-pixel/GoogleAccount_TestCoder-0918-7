@@ -1,1 +1,1 @@
-Nothing to ignore - the added file `recipe_random_name.rb` is a source code file that should be tracked in version control.
+Nothing to output - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files that need to be ignored.
