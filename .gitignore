@@ -1,7 +1,1 @@
-(student_grades_38595.lua is a duplicate/temporary file that should be ignored)
-
-```
-# Temporary/Lock files
-student_grades_*.lua
-!student_grades.lua
-```
+Nothing should be ignored in this case, as the added files are both Python source files (.py) which are legitimate source code files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding ignore rules.
