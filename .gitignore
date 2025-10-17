@@ -1,4 +1,49 @@
 ```
-# SQL dump files
-*.sql
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Cache directories
+.pytest_cache/
+.mypy_cache/
 ```
