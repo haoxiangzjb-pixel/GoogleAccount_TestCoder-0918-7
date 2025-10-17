@@ -1,29 +1,23 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.a
-*.lib
-*.so
-*.dll
-*.dylib
+# Configuration and task files
+*.yml
+*.yaml
 
-# Dependencies
-deps/
-
-# Logs and temp files
+# Ansible specific
+*.retry
 *.log
+
+# Temporary and cache files
 *.tmp
 *.swp
+*.swo
 
-# Environment
+# Environment and local settings
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -32,4 +26,15 @@ deps/
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Local configuration overrides
+.local
 ```
