@@ -1,36 +1,23 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-
-# Dependencies
-target/
-.libs/
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editors
+.vscode/
+.idea/
 
-# Scala specific
-*.jar
-*.war
-*.class
+# System files
 .DS_Store
+Thumbs.db
 ```
