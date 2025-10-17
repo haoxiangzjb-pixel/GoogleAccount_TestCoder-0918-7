@@ -1,1 +1,17 @@
-(dm5qa79jax.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
