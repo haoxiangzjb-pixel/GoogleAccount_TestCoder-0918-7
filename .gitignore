@@ -2,15 +2,18 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.class
+*.pyc
+__pycache__/
+*.swiftmodule
 
 # Dependencies
-target/
-Cargo.lock
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.
 
 # Logs and temp files
 *.log
@@ -21,48 +24,22 @@ Cargo.lock
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# Rust specific
-target/
-Cargo.lock
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -85,8 +62,4 @@ Cargo.lock
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
 ```
