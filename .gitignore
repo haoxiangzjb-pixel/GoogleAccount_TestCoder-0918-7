@@ -1,11 +1,46 @@
 ```
-# Groovy temporary files
-*.groovy
+# Compiled and build artifacts
+*.plc
+*.plx
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+lib/
+blib/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+dist/
+build/
+target/
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.coverage.*
+.nyc_output/
+istanbul/
+.mypy_cache/
+.pytest_cache/
+.tox/
 ```
