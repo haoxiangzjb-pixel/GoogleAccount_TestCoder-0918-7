@@ -1,0 +1,16 @@
+[application]
+name = "MyAwesomeApp"
+version = "1.0.0"
+debug = true
+
+[server]
+host = "localhost"
+port = 8080
+timeout = 30
+
+[database]
+host = "db.example.com"
+port = 5432
+name = "myapp_db"
+username = "db_user"
+password = "secret_password"
