@@ -1,15 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
+# Elixir/Mix specific ignores
+ebin/
+*.ez
+.erlang.cookie
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
+deps/
+_build/
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -19,13 +21,10 @@ dist-newstyle/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
-
-# OS generated files
+# OS specific
 .DS_Store
 Thumbs.db
 ```
