@@ -1,30 +1,26 @@
 ```
-# Compiled files
-*.class
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# Thrift generated files
+*.thrift.gy
+*.thrift.go
+*.thrift.java
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.c
+*.thrift.cs
+*.thrift.d
+*.thrift.dart
+*.thrift.erl
+*.thrift.hx
+*.thrift.js
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.pl
+*.thrift.rs
+*.thrift.scala
+*.thrift.st
+*.thrift.ts
 ```
