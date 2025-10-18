@@ -1,8 +1,16 @@
 ```
-# Kubernetes configuration files
-*.yaml
-*.yml
-
-# If this is a generated file, you might want to keep it
-# Otherwise consider if it should be version controlled
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.pdf
 ```
