@@ -1,5 +1,28 @@
-(reverse_list.ex is a source code file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-```elixir
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
