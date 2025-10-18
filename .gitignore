@@ -1,3 +1,18 @@
-(filter_closure_1620.groovy seems to be a source code file, and there are no build artifacts, dependencies, or temporary files in the changes, so no .gitignore rules are needed)
+```
+# Temporary files
+*.tmp
+tmp.*
 
-(empty - output nothing)
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
+backup_*
+```
