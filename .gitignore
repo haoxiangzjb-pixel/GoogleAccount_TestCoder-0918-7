@@ -1,9 +1,34 @@
 ```
-# Configuration and YAML files
-*.yml
-*.yaml
+# Compiled files
+*.o
+*.obj
+*.out
 
-# But preserve the specific YAML files that were added
-!ghi14me82h.yml
-!restart_service_playbook.yml
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
