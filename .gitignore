@@ -1,1 +1,54 @@
-Nothing to ignore - the change list contains only a source code file (.erl) which should not be ignored.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+.Python
+__pycache__/
+*.py[cod]
+*$py.class
+*$pyc.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.egg-info/
+.svn/
+.wafpickle-*
+```
