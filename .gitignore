@@ -33,10 +33,15 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Coverage
+# Build directories
+dist/
+build/
+target/
 coverage/
 htmlcov/
-.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
 
 # Compressed files
 *.zip
@@ -61,4 +66,8 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage
+.coverage
+
 ```

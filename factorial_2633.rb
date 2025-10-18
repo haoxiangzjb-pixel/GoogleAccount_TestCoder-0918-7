@@ -1,0 +1,1 @@
+def factorial(n)\n  return 1 if n <= 1\n  n * factorial(n - 1)\nend\n\n# Example usage:\nputs factorial(5)
