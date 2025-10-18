@@ -1,44 +1,43 @@
-*.pl
-*.plx
-*.pm
-*.pod
-*.t
-*.PL
+```
+# Configuration files
+*.json
 
-#Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Environment and local config
+.env
+.env.local
+*.env.*
 
-#Dependencies
-lib/
-blib/
-pm_to_blib/
-*.bak
-*.old
-
-#Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
-*.swo
 
-#System files
+# Editors and IDE
+.vscode/
+.idea/
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# System files
 .DS_Store
 Thumbs.db
 
-#Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-#Backup and compressed files
-*.bak
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -61,3 +60,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
