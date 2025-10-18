@@ -1,1 +1,31 @@
-(random_hello.html is a source file, not a build artifact or temporary file, so no .gitignore rules are needed)
+```gitignore
+# R-specific build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+
+# Plots and generated images (if they are build artifacts)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.pdf
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+```
