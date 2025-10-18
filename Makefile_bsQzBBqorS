@@ -1,0 +1,48 @@
+# Makefile for C++ project
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall -Wextra -g
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/program
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	@mkdir -p $(BINDIR)
+	$(CXX) $(OBJECTS) -o $@
+	@echo "Build completed successfully!"
+
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: build
+	@echo "Running tests..."
+	@if [ -f $(BINDIR)/test_program ]; then \
+		./$(BINDIR)/test_program; \
+	else \
+		echo "No test program found. Run 'make build-tests' to build tests first."; \
+	fi
+
+# Build tests
+build-tests:
+	@echo "Building tests..."
+	@# Add commands to build test files if they exist
+	@find . -name "*test*.cpp" -exec $(CXX) $(CXXFLAGS) {} -o $(BINDIR)/test_program \;
+
+# Clean target
+clean:
+	@echo "Cleaning build artifacts..."
+	@rm -rf $(OBJDIR) $(BINDIR)
+	@echo "Clean completed!"
+
+# Phony targets
+.PHONY: all build test clean build-tests
