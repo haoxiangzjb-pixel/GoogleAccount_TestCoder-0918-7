@@ -1,19 +1,6 @@
 ```
-# Kubernetes/Docker related
-*.yaml
-*.yml
-
-# If this is a Kubernetes project with potential build artifacts
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# Compiled and build artifacts
+*.js
 
 # Logs and temp files
 *.log
@@ -28,8 +15,4 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
 ```
