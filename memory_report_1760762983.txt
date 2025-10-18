@@ -1,0 +1,50 @@
+               total        used        free      shared  buff/cache   available
+Mem:           534Mi       286Mi        41Mi        36Ki       217Mi       247Mi
+Swap:             0B          0B          0B
+MemTotal:         546884 kB
+MemFree:           42764 kB
+MemAvailable:     253764 kB
+Buffers:            1164 kB
+Cached:           198400 kB
+SwapCached:            0 kB
+Active:           266120 kB
+Inactive:         184624 kB
+Active(anon):     251256 kB
+Inactive(anon):       16 kB
+Active(file):      14864 kB
+Inactive(file):   184608 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Dirty:               772 kB
+Writeback:             0 kB
+AnonPages:        251208 kB
+Mapped:            81488 kB
+Shmem:                36 kB
+Slab:              34076 kB
+SReclaimable:      23124 kB
+SUnreclaim:        10952 kB
+KernelStack:        1428 kB
+PageTables:         1372 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      273440 kB
+Committed_AS:     469252 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:           0 kB
+VmallocChunk:          0 kB
+Percpu:              384 kB
+AnonHugePages:         0 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:       10240 kB
+DirectMap2M:      948224 kB
+DirectMap1G:           0 kB
