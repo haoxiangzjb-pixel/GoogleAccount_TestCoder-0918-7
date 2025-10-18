@@ -2,16 +2,12 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
+*.hi
 
 # Dependencies
-build/
-dist/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -26,4 +22,19 @@ dist/
 .env
 .env.local
 *.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.Python
+
+# System files
+.DS_Store
+Thumbs.db
 ```
