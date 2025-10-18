@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes, as they are only source code files (.f90 files) without any build artifacts, dependencies, or temporary files.
+```gitignore
+# PowerShell related
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
