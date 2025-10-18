@@ -1,36 +1,26 @@
 ```
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
+# Compiled files
+*.nimble
+*.nims
 *.so
 *.dll
 *.exe
+*.o
+*.obj
 
-# Dependencies
-.libs/
-lib/
-libs/
-
-# Build directories
+# Build artifacts
 build/
 dist/
-target/
+.nimcache/
 
-# Gradle
-.gradle/
-.gradle/
-!gradle/
-gradle/
+# Dependencies
+.nimble/
+nimbledeps/
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -40,9 +30,13 @@ gradle/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # OS
 .DS_Store
