@@ -20,4 +20,54 @@ venv/
 # Editors
 .vscode/
 .idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+.junit.xml
+*.junit.xml
+.nyc_output/
+coverage.xml
+*.coverage
+.coverage.*
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyTest
+.pytest_cache/
+
+# VS Code
+.vscode/settings.json
+
+# Distribution artifacts
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
 ```
