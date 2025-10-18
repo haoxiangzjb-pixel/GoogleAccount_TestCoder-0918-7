@@ -1,3 +1,26 @@
-(random_greeting.ex is an Elixir source file, which should not be ignored)
+```
+# Zig compiler distribution
+zig-*/**
 
-(empty — output nothing)
+# Build artifacts and dependencies (if any Zig projects are built)
+zig-cache/
+zig-out/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
+zig.tar.xz
