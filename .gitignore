@@ -1,29 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
+(reverse_list.ex is a source code file, so no ignores needed)
 
-# Dependencies
-build/
-dist/
+```elixir
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
