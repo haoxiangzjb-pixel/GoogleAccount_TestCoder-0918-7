@@ -1,28 +1,8 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+# SQL query files - assuming these might be generated or temporary
+*.sql
 
-# Dependencies
-rebar3/
-.erlang.cookie
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
-
-# Environment
-.env
-.env.local
-*.env.*
+# If these are specific query files that are generated, keep them ignored
+query_users_orders.sql
+s3jyhpesng.sql
 ```
