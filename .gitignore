@@ -1,16 +1,7 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# JSON files that might be temporary or generated
+*.json
 
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# If this is a specific pattern, preserve the exact file
+5b0c0023a4b74af1.json
 ```
