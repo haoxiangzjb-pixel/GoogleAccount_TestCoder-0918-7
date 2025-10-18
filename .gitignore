@@ -1,24 +1,178 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
+# Configuration and template files
+*.yml
+*.yaml
 
-# Dependencies
-library/
-lib/
+# Serverless framework
+.serverless/
+.sls/
+serverless-template.yml
 
 # Temporary files
 *.tmp
 *.temp
-*.swp
-*~
 
 # Logs
 *.log
 
 # Environment files
-.Renviron
-.Rprofile
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.cjs
+.pnp.loader.mjs
+
+# Build outputs
+dist/
+build/
+target/
+out/
+_output/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Docker
+.dockerenv
+Dockerfile*
+
+# Git
+.git/
+!.gitignore
+
+# IDE specific
+.vs/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Temporary build files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.class
+*.jar
+*.war
+*.ear
+*.bin
+*.out
+*.pid
+*.seed
+*.lock
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.dump
+*.dmp
+*.core
+*.stackdump
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.patch
+*.diff
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.tox/
+nox/
+.venv/
+venv/
+.env
+.env.local
+.env.*
+!d6eb8ac1a67fd148.yml
+!serverless_template.yml
 ```
