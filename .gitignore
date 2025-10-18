@@ -1,1 +1,47 @@
-Nothing should be ignored in this case, as only a source code file (.swift) was added without any build artifacts, dependencies, or temporary files.
+```
+# Serverless framework
+.serverless/
+.serverless_plugins/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+dist/
+build/
+target/
+.out
+.o
+.obj
+.a
+.so
+.dll
+.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+```
