@@ -1,15 +1,29 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Zig build artifacts
+zig-cache/
+zig-out/
+
+# Dependencies
+.zig-cache/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -17,26 +31,43 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if mixed project)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.Python
+*.so
+
+# Node.js (if mixed project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
 
 # Build directories
-dist/
 build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# System files
-.DS_Store
-Thumbs.db
+dist/
 ```
