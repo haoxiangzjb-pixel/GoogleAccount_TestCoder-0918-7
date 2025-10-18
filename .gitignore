@@ -1,15 +1,38 @@
-```
-# Compiled and build artifacts
+```perl
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.pod~
+
+# Compiled files
 *.o
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Editors
+# Backup files
+*~
+\#*\#
+.bak
+*.bak
+
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
