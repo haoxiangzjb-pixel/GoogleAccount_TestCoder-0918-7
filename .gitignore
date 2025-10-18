@@ -1,1 +1,17 @@
-(src/FocusDirective.vue)
+```
+# R plots and generated images
+Rplots.pdf
+
+# Dependencies
+.libPaths/
+.Rproj.user/
+.Rhistory
+.Rdata
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.Renviron
+```
