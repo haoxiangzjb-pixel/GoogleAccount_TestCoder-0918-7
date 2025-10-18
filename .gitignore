@@ -1,56 +1,44 @@
-```
-# Prolog related
-*.pl~
-*.plt
-*.qlf
+*.pl
+*.plx
+*.pm
+*.pod
+*.t
+*.PL
 
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+#Compiled and build artifacts
 *.o
 *.obj
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
+#Dependencies
+lib/
+blib/
+pm_to_blib/
+*.bak
+*.old
 
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+#System files
+.DS_Store
+Thumbs.db
 
-# Editors
+#Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
-.DS_Store
-Thumbs.db
-
-# Compressed files
+#Backup and compressed files
+*.bak
 *.zip
 *.gz
 *.tar
@@ -73,4 +61,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
