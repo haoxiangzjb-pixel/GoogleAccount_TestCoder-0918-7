@@ -1,19 +1,42 @@
 ```
 # Compiled and build artifacts
+*.class
+*.jar
+*.pyc
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-lib/
-deps/
-.crystal/
-.sass-cache/
+libs/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build directories
+build/
+dist/
+target/
+
+# Gradle
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
@@ -22,4 +45,12 @@ deps/
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Maven (from target directory pattern)
+target/
 ```
