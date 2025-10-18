@@ -1,14 +1,14 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+*.ex
+compile_info_*.ex
+compiler_info_macro.ex
+test_compiler_macro.ex
 
 # Dependencies
-rebar3/
-.erlang.cookie
+.julia/
+.zig/
+target/
 
 # Logs and temp files
 *.log
@@ -18,11 +18,9 @@ rebar3/
 # Editors
 .vscode/
 .idea/
-*.swp
-*~
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 ```
