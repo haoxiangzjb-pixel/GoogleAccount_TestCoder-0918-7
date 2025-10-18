@@ -1,31 +1,3 @@
-```
-# Configuration files
-*.yml
-*.yaml
+(car.dart is a source code file, so no files in the changeset require ignoring)
 
-# Serverless framework
-.serverless/
-.sls/
-.serverless_plugins/
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
-```
+(empty — output nothing)
