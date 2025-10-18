@@ -1,12 +1,11 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Configuration files
+*.toml
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
@@ -16,29 +15,38 @@ env/
 *.swp
 *.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-*.pyo
-*.pyd
-
 # OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
 
-# Package distributions
+# Build artifacts
 dist/
 build/
-*.egg-info/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+*.pyc
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Editors
+.vscode/
+.idea/
 ```
