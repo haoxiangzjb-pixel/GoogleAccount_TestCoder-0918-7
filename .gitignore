@@ -1,39 +1,35 @@
 ```
-# Configuration files
-*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors and IDEs
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
-.Python
-venv/
-.venv/
-env/
-ENV/
 
-# Build directories
-dist/
-build/
-target/
-out/
+# Scraping artifacts
+scraped_*.txt
+scraped_*.py
 
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
