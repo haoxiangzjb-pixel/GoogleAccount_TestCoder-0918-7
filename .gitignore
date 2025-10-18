@@ -1,1 +1,26 @@
-Nothing should be ignored since the changes only include source code files (.py) and an image file (.jpg), with no build artifacts, dependencies, or temporary files present.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.out
+*.bin
+*.bit
+*.hex
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
