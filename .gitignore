@@ -1,6 +1,12 @@
 ```
 # Compiled and build artifacts
-*.js
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
