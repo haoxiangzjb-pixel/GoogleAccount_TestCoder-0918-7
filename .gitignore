@@ -1,18 +1,17 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
-# Environment
-.env
-.env.local
-*.env.*
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temp files
 *.tmp
 *.swp
 
@@ -20,15 +19,7 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+# System files
+.DS_Store
+Thumbs.db
 ```
