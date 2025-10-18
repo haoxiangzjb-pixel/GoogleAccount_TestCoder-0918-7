@@ -1,1 +1,4 @@
-(check_disk_usage.sh is a shell script, which is a source file, so no .gitignore rules needed)
+```
+# CI/CD
+.github/workflows/
+```
