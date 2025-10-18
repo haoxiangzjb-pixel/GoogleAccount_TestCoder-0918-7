@@ -1,37 +1,9 @@
 ```
-# Dependencies
-node_modules/
+# Configuration and YAML files
+*.yml
+*.yaml
 
-# Build artifacts
-*.test.*.js
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar
-*.tar.gz
-*.zip
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# But preserve the specific YAML files that were added
+!ghi14me82h.yml
+!restart_service_playbook.yml
 ```
