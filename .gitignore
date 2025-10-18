@@ -1,50 +1,55 @@
 ```
-# Generated from file changes
-# Thrift files
-*.thrift~
-
-# Common build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Common temp files
-*.tmp
-*.swp
-*.swo
-*.log
+# Database/query files
+*.sql
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editor files
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
 .vscode/
 .idea/
-__pycache__/
-*.pyc
+*.swp
+*.swo
 
-# Build directories
-dist/
-build/
-target/
+# Dependencies
 node_modules/
 venv/
 .venv/
-
-# Coverage
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 
 # Compressed files
 *.zip
