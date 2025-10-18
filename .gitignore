@@ -1,9 +1,11 @@
-```gitignore
-# Image files (if generated/computed)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webm
+```
+# Log files
+*.txt
+
+# PowerShell temp files
+*.tmp
+*.temp
+
+# Process-related outputs
+processes_*.txt
 ```
