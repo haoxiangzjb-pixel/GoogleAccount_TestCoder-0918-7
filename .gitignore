@@ -1,4 +1,23 @@
 ```
-# Build system
-Makefile_7e4f05115523
+# Compiled and build artifacts
+*.solc
+*.bin
+*.abi
+*.json
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
