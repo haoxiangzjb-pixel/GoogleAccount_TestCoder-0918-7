@@ -1,21 +1,4 @@
 ```
-# Docker
-.dockerenv
-.dockerignore
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*~
-.#*
-.DS_Store
-Thumbs.db
+# CI/CD
+.github/workflows/
 ```
