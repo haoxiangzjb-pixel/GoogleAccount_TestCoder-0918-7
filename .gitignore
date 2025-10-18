@@ -1,5 +1,34 @@
-(image_processing.py and image_script_20251016_051741_2ij80s.py are source code files, no build artifacts, dependencies, or temp files detected)
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
+.Renviron
 
-```python
+# Compiled and build artifacts
+*.o
+*.so
+*.dll
+*.dylib
+*.exe
 
+# Dependencies
+renv/
+packrat/
+library/
+*.tar.gz
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj
+.Rbuildignore
+
+# System files
+.DS_Store
+Thumbs.db
 ```
