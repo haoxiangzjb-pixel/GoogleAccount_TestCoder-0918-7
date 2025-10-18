@@ -1,11 +1,1 @@
-```
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-```
+(book_c725d49d.json is a data file, not a build artifact, dependency, or temp file - it appears to be source content that should be tracked)
