@@ -1,23 +1,40 @@
 ```
-# Compiled files
+# Compiled and build artifacts
 *.mex*
 *.o
 *.obj
-*.a
-*.so
 *.dll
+*.so
+*.a
+*.lib
+*.dylib
 *.exe
-*.out
 
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-*~
-```
+# Dependencies
+matlab/
+octave/
 
-Wait, let me reconsider. The files '5bSgNSoeCW.m' and 'mean_function.m' appear to be MATLAB source files (with .m extension), which are source code files that should NOT be ignored. Based on rule #6, if the change list contains only source files (like .m files), I should output an empty .gitignore.
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-```
+# Editors
+.vscode/
+.idea/
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
 ```
