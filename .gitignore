@@ -1,16 +1,10 @@
 ```
 # Compiled and build artifacts
-*.cr
-
-# Dependencies
-.libs/
-lib/
-ext/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
@@ -20,4 +14,29 @@ ext/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# System files
+.DS_Store
+Thumbs.db
 ```
