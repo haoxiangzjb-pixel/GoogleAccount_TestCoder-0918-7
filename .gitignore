@@ -1,35 +1,21 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# R plot outputs
+Rplots.pdf
+*.png
 
-# Logs and temp files
-*.log
+# Dependencies
+.libPaths/
+library/
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Scraping artifacts
-scraped_*.txt
-scraped_*.py
-
+.Rprofile
+.RData
+.Rhistory
 ```
