@@ -1,17 +1,34 @@
 ```
-# R plots and generated images
-Rplots.pdf
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
 # Dependencies
-.libPaths/
-.Rproj.user/
-.Rhistory
-.Rdata
+lib/
+libs/
+jars/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
-.Renviron
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
