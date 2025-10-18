@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes, as they are only source code files (.f90 files) without any build artifacts, dependencies, or temporary files.
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Logs
+*.log
+
+#Environment
+.env
+.env.local
+*.env.*
+
+#Editors
+.vscode/
+.idea/
+
+#Temp markdown files
+tmp*.md
+```
