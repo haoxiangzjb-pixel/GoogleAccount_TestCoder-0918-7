@@ -1,11 +1,6 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
+*.cr
 
 # Logs and temp files
 *.log
@@ -20,5 +15,4 @@ vendor/
 # Editors
 .vscode/
 .idea/
-
 ```
