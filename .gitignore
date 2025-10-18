@@ -1,50 +1,8 @@
 ```
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+# JSON files that might be temporary or generated
+*.json
 
-# Dependencies
-.libs/
-lib/
-libs/
-
-# Build directories
-build/
-dist/
-target/
-
-# Gradle
-.gradle/
-.gradle/
-!gradle/
-gradle/
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# OS
-.DS_Store
-Thumbs.db
+# Backup in case the specific files are temporary
+42hu3rtaeo54rbty.json
+api_response.json
 ```
