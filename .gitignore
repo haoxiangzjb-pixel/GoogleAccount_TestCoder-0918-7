@@ -1,1 +1,40 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are legitimate source files that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the change list that would warrant adding to .gitignore.
+```
+# Compiled MATLAB files
+*.mex*
+*.mat
+*.fig
+*.p
+
+# MATLAB cache and temporary files
+*.tmp
+*.log
+@*/
+
+# Build artifacts
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+target/
+.gradle/
+```
