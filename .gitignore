@@ -1,1 +1,43 @@
-Nothing should be ignored based on the provided file changes. The added file `lambda_function_s7la74dv.py` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+
+# MATLAB specific
+*.mat
+*.fig
+*.mlock
+@*/
+
+# Build directories
+build/
+dist/
+out/
+bin/
+
+# Dependencies
++*/
+private/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
