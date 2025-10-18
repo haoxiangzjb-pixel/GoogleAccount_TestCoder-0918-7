@@ -1,9 +1,13 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Perl-specific
+*.pl~
 
-# Environment files
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment and config
 .env
 .env.local
 *.env.*
@@ -11,37 +15,7 @@ __pycache__/
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE files
+# Editor/IDE
 .vscode/
 .idea/
-*.swo
-
-# Build artifacts
-dist/
-build/
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
 ```
