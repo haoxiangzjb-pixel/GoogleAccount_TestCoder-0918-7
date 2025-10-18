@@ -1,37 +1,35 @@
 ```
-# Compiled Python files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
-
-# Django specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-*.db
-*.sqlite3
-*.log
-media/
-staticfiles/
-.env
-.env.local
+*.o
+*.obj
+*.out
 
 # Dependencies
-venv/
 .venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
+*.env.*
 
-# Logs
-*.log
-
-# Editor files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS files
+# System files
 .DS_Store
 Thumbs.db
 ```
