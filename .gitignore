@@ -1,15 +1,23 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
+*.class
+*.groovy.class
+
+# Dependencies
+.gradle/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Output files
-*.txt
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
