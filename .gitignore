@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file that should be tracked in version control.
+```
+# Compiled Scala files
+*.class
+
+# Scala build artifacts
+*.jar
+*.war
+*.ear
+target/
+dist/
+build/
+
+# Dependencies
+lib_managed/
+project/
+*.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+```
