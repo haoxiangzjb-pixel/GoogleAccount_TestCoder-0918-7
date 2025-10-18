@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+        .form-container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Simple Form</h2>
+        <form>
+            <label for="inputField">Enter text:</label>
+            <input type="text" id="inputField" name="inputField" placeholder="Type something...">
+            <button type="button" onclick="handleFormSubmit()">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        function handleFormSubmit() {
+            const input = document.getElementById('inputField');
+            if (input.value.trim() !== '') {
+                alert('You entered: ' + input.value);
+            } else {
+                alert('Please enter some text');
+            }
+        }
+    </script>
+</body>
+</html>
