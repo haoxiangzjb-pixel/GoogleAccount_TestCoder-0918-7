@@ -26,9 +26,9 @@ env/
 .idea/
 
 # Coverage reports
-.coverage
-htmlcov/
 coverage/
+htmlcov/
+.coverage
 
 # Python cache
 .mypy_cache/
