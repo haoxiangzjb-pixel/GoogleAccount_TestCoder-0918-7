@@ -1,11 +1,1 @@
-```
-zig-cache/
-zig-out/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-```
+Nothing should be ignored based on the provided file changes. The added file 'EatdBB2XZf.go' is a source code file (.go extension) which should not be ignored.
