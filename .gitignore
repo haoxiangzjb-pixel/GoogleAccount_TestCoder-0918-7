@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes. The added file 'focusDirective.vue' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.out
+*.bin
+*.hex
+
+# IDE and editor files
+.vim/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
