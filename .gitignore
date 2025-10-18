@@ -1,38 +1,5 @@
-```perl
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.pod~
+(plot_bar_chart.r is a source file, so no ignores needed)
 
-# Compiled files
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+```r
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Backup files
-*~
-\#*\#
-.bak
-*.bak
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
