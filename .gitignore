@@ -1,28 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.o.d
-*.out
+# Build artifacts
+*.js
 
-# Dependencies and build directories
-obj/
-build/
-dist/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
 ```
