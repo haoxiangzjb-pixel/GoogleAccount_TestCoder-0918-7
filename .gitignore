@@ -1,11 +1,14 @@
 ```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
+#Temp files
 *.tmp
-*.temp
+*.swp
+*.swo
 
-# Logs
-*.log
+#Erlang/OTP
+*.beam
+*.app
+*.rel
+*.boot
+*.script
+ebin/
 ```
