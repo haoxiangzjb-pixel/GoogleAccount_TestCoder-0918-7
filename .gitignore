@@ -1,42 +1,21 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Docker
+.dockerenv
+.dockerignore
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-
-# Virtual environments
-.venv/
-venv/
-env/
-
-# System files
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
 .DS_Store
 Thumbs.db
 ```
