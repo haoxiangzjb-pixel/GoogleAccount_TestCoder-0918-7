@@ -1,11 +1,7 @@
 ```
-# Rust build artifacts
-target/
-Cargo.lock
-
-# Compiled files
-*.rs.bk
+# Compiled and build artifacts
 *.pyc
+__pycache__/
 *.o
 *.obj
 *.exe
@@ -18,10 +14,9 @@ Cargo.lock
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.dependabot/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -29,23 +24,18 @@ __pycache__/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# System
-.DS_Store
-Thumbs.db
 
 # Compressed files
 *.zip
