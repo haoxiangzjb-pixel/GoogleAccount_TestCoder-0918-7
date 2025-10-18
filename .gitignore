@@ -1,4 +1,16 @@
 ```
-# Build system
-Makefile_7e4f05115523
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
