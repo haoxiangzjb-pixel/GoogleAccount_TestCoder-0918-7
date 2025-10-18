@@ -1,52 +1,57 @@
 ```
-# Configuration files
-*.toml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lx2
+*.vpd
+
+# Dependencies and build directories
+build/
+dist/
+target/
+*.so
+*.dll
+*.dylib
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Simulation and synthesis tools
+*.vcd
+*.fst
+*.lxt
+*.lx2
+*.vpd
+*.ghw
+*.vhd
+*.sv
+*.sdf
+*.sdc
+*.xdc
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Environment files
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
-.zig/
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-*.pyc
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Editors
-.vscode/
-.idea/
 ```
