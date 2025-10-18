@@ -2,27 +2,22 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-*.o.d
 *.out
 
-# Dependencies and build directories
-obj/
-build/
-dist/
-target/
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
