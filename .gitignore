@@ -1,34 +1,5 @@
-```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-*.class
-*.pyc
-__pycache__/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-dist/
-build/
-target/
+```bash
+# Temporary scripts generated at runtime
+memory_check_*.sh
+generate_random_memory_script.sh
 ```
