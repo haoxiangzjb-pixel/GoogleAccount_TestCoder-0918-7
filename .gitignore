@@ -1,14 +1,23 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-*.zig-cache
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Build files
-build/
-dist/
+# Dependencies
+.venv/
+venv/
 
-# Temporary build files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
