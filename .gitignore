@@ -1,31 +1,30 @@
 ```
-# Docker-related
-Dockerfile_*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Erlang/OTP specific ignores
+*.beam
+*.app
+*.app.src
+ebin/
+logs/
+erl_crash.dump
 
 # Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+rebar3/
+_rebuild/
+*.rebar
+rebar.lock
 
-# Build artifacts
-dist/
-build/
-target/
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
 ```
