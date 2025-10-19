@@ -1,47 +1,50 @@
 ```
-# Serverless framework
-.serverless/
-.serverless_plugins/
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
+# Temporary PHP files
+*.php~
+*.php.bak
 *.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# OS generated files
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Cache directories
-.cache/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
 
-# Build outputs
+# Build artifacts
 dist/
 build/
-target/
-.out
-.o
-.obj
-.a
-.so
-.dll
-.exe
+*.o
+*.obj
+*.out
 
 # Dependencies
+vendor/
 node_modules/
 venv/
 .venv/
-.env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+target/
+.gradle/
 ```
