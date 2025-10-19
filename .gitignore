@@ -1,9 +1,30 @@
 ```
-# Configuration and YAML files
-*.yml
-*.yaml
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+*.map
 
-# But preserve the specific YAML files that were added
-!ghi14me82h.yml
-!restart_service_playbook.yml
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+dist/
+build/
+lib/
+tmp/
 ```
