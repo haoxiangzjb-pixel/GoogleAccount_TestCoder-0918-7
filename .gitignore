@@ -1,15 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
+(flask_json_app_78945.py is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```python
 
-# Output files
-*.txt
 ```
