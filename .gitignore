@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file '0c16530c9bd7.kt' is a source code file (.kt extension indicates Kotlin) and does not fall into any of the categories that should be ignored according to the rules.
+```
+# Compiled files
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Build artifacts
+nimcache/
+build/
+dist/
+
+# Dependencies
+.nimble/
+v1/
+pkgs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+```
