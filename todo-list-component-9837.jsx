@@ -1,0 +1,127 @@
+import React, { useState } from 'react';
+
+const TodoList = () => {
+  const [todos, setTodos] = useState([]);
+  const [inputValue, setInputValue] = useState('');
+
+  const handleInputChange = (e) => {
+    setInputValue(e.target.value);
+  };
+
+  const addTodo = () => {
+    if (inputValue.trim() !== '') {
+      setTodos([...todos, { id: Date.now(), text: inputValue, completed: false }]);
+      setInputValue('');
+    }
+  };
+
+  const deleteTodo = (id) => {
+    setTodos(todos.filter(todo => todo.id !== id));
+  };
+
+  const toggleTodo = (id) => {
+    setTodos(
+      todos.map(todo =>
+        todo.id === id ? { ...todo, completed: !todo.completed } : todo
+      )
+    );
+  };
+
+  const handleKeyPress = (e) => {
+    if (e.key === 'Enter') {
+      addTodo();
+    }
+  };
+
+  return (
+    <div style={{ padding: '20px', maxWidth: '500px', margin: '0 auto' }}>
+      <h1>Список дел</h1>
+      <div style={{ display: 'flex', marginBottom: '20px' }}>
+        <input
+          type="text"
+          value={inputValue}
+          onChange={handleInputChange}
+          onKeyPress={handleKeyPress}
+          placeholder="Добавить новую задачу..."
+          style={{ 
+            flex: 1, 
+            padding: '10px', 
+            fontSize: '16px',
+            border: '1px solid #ccc',
+            borderRadius: '4px 0 0 4px'
+          }}
+        />
+        <button 
+          onClick={addTodo}
+          style={{
+            padding: '10px 20px',
+            fontSize: '16px',
+            backgroundColor: '#4CAF50',
+            color: 'white',
+            border: 'none',
+            borderRadius: '0 4px 4px 0',
+            cursor: 'pointer'
+          }}
+        >
+          Добавить
+        </button>
+      </div>
+      
+      <ul style={{ listStyleType: 'none', padding: 0 }}>
+        {todos.map(todo => (
+          <li 
+            key={todo.id}
+            style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              padding: '10px',
+              margin: '5px 0',
+              backgroundColor: '#f9f9f9',
+              borderRadius: '4px',
+              boxShadow: '0 2px 4px rgba(0,0,0,0.1)'
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center' }}>
+              <input
+                type="checkbox"
+                checked={todo.completed}
+                onChange={() => toggleTodo(todo.id)}
+                style={{ marginRight: '10px' }}
+              />
+              <span 
+                style={{ 
+                  textDecoration: todo.completed ? 'line-through' : 'none',
+                  color: todo.completed ? '#888' : '#333'
+                }}
+              >
+                {todo.text}
+              </span>
+            </div>
+            <button
+              onClick={() => deleteTodo(todo.id)}
+              style={{
+                padding: '5px 10px',
+                backgroundColor: '#f44336',
+                color: 'white',
+                border: 'none',
+                borderRadius: '4px',
+                cursor: 'pointer'
+              }}
+            >
+              Удалить
+            </button>
+          </li>
+        ))}
+      </ul>
+      
+      {todos.length === 0 && (
+        <p style={{ textAlign: 'center', color: '#888' }}>
+          Список задач пуст. Добавьте новую задачу!
+        </p>
+      )}
+    </div>
+  );
+};
+
+export default TodoList;
