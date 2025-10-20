@@ -1,4 +1,50 @@
 ```
-# Generated from file changes
-*.thrift
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+deps/
+build/
+
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+sdist/
+bdist/
+*.egg-info/
+.Python
 ```
