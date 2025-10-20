@@ -1,8 +1,32 @@
 ```
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+*.scb
+*.scc
+
+# Scala build artifacts
+target/
+dist/
+build/
+
+# Dependencies
+lib_managed/
+project/project/
+*.lock
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
 # Temporary files
 *.tmp
-*.temp
-*.cr
+*.swp
+*~
 
 # Logs
 *.log
@@ -10,5 +34,5 @@
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```
