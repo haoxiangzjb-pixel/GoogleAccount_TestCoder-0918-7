@@ -1,0 +1,64 @@
+/* CSS Rotation Animation */
+
+/* Basic rotation animation */
+.spinning {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  margin: 100px auto;
+  border-radius: 10px;
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Continuous rotation with different easing */
+.smooth-rotate {
+  animation: spin 2s ease-in-out infinite;
+}
+
+/* Fast rotation */
+.quick-spin {
+  animation: spin 0.8s linear infinite;
+}
+
+/* Ping-pong rotation (rotates back and forth) */
+.ping-pong-rotate {
+  animation: pingPongRotate 2s ease-in-out infinite;
+}
+
+@keyframes pingPongRotate {
+  0% {
+    transform: rotate(-30deg);
+  }
+  50% {
+    transform: rotate(30deg);
+  }
+  100% {
+    transform: rotate(-30deg);
+  }
+}
+
+/* Rotation with scaling effect */
+.rotate-scale {
+  animation: rotateAndScale 2s linear infinite;
+}
+
+@keyframes rotateAndScale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}

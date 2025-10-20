@@ -1,28 +1,26 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.css.map
+*.min.css
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Dependencies
+node_modules/
 ```
