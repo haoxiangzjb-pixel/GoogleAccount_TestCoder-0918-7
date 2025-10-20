@@ -1,16 +1,31 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Editors
-.vscode/
-.idea/
+# Testing
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
-# Logs and temp files
+# Environment
+.venv/
+venv/
+env/
+.ENV
+
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
