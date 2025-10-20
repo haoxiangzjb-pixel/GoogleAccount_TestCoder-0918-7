@@ -1,43 +1,28 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies and build directories
-build/
-dist/
-*.dist/
-*.build/
-
-# Logs and temp files
-*.log
+# Shell script backups and temporary files
+*.sh.bak
+*.sh~
 *.tmp
-*.swp
+
+# Log files
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage and test results
-coverage/
-htmlcov/
-.coverage
-*.coverage
+# System files
+.DS_Store
+Thumbs.db
 
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
