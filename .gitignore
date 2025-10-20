@@ -1,44 +1,71 @@
 ```
-# Python
+# Visual Basic/Office files
+*.bas
+*.vba
+*.frm
+*.cls
+*.vbp
+*.dsr
+*.ctl
+*.pag
+*.log
+*.tmp
+*.~*
+*.bak
+*.cache
+*.obj
+*.tlb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# General temp and cache files
+*.tmp
+*.temp
+*.cache
+*.log
+*.bak
+*.old
+*.~*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+._*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependencies and build artifacts
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-env/
-venv/
+*.so
+*.egg-info/
+dist/
+build/
+target/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-.DS_Store
+venv/
+.env/
 
-# Distribution / packaging
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
+# Coverage reports
+coverage/
+htmlcov/
 .coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+*.coverage
 ```
