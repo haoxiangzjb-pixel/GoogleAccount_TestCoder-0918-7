@@ -1,8 +1,9 @@
 ```
-# R plots and generated files
-Rplots.pdf
-*.r
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Images (not ignored as they are likely project outputs)
-# barplot_output.png - keep this as it's likely a project output
+# Configuration files
+server-config-*.json
 ```
