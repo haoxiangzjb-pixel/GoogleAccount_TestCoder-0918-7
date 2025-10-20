@@ -1,11 +1,19 @@
-(recipe_package_install.rb matches a common Ruby dependency/bundle pattern)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
 
 # Dependencies
-vendor/bundle/
-.bundle/
-Gemfile.lock
+lib/
+obj/
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
