@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file 'README_project_8721.md' is a documentation file that should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.go
+*.thrift.java
+*.thrift.py
+*.thrift.js
+*.thrift.ts
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.cpp
+*.thrift.d
+*.thrift.dart
+*.thrift.erl
+*.thrift.html
+*.thrift.js
+*.thrift.st
+*.thrift.swift
+*.thrift.xml
+```
