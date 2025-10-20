@@ -1,14 +1,31 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*.ini
+# Compiled and build artifacts
+*.css.map
+*.min.css
+*.bundle.css
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Distribution and build directories
+dist/
+build/
+target/
 ```
