@@ -4,8 +4,8 @@
 __pycache__/
 
 # Virtual environments
-venv/
 .venv/
+venv/
 env/
 
 # Logs
@@ -30,16 +30,6 @@ coverage/
 htmlcov/
 
 # Python cache
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
+.mypy_cache/
+.pytest_cache/
 ```
