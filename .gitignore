@@ -1,36 +1,17 @@
 ```
 # Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+*.pyc
+__pycache__/
 
 # Dependencies
-.libs/
-lib/
-libs/
+.venv/
+venv/
+node_modules/
 
-# Build directories
-build/
-dist/
-target/
-
-# Gradle
-.gradle/
-.gradle/
-!gradle/
-gradle/
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -40,11 +21,17 @@ gradle/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+MANIFEST
 ```
