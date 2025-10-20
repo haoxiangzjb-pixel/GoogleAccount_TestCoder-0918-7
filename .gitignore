@@ -1,82 +1,50 @@
 ```
-# Configuration and template files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Serverless framework
-.serverless/
-.sls/
-serverless-template.yml
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
-# OS files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Backup files
-*~
-*.bak
-*.backup
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnp.cjs
-.pnp.loader.mjs
-
-# Build outputs
+# Build directories
 dist/
 build/
 target/
-out/
-_output/
+.gradle/
 
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -99,80 +67,4 @@ env/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Docker
-.dockerenv
-Dockerfile*
-
-# Git
-.git/
-!.gitignore
-
-# IDE specific
-.vs/
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# Temporary build files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.class
-*.jar
-*.war
-*.ear
-*.bin
-*.out
-*.pid
-*.seed
-*.lock
-*.log
-*.sql
-*.sqlite
-*.sqlite3
-*.db
-*.db3
-*.dump
-*.dmp
-*.core
-*.stackdump
-*.swp
-*.swo
-*~
-*.tmp
-*.temp
-*.bak
-*.backup
-*.old
-*.orig
-*.rej
-*.patch
-*.diff
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-.eggs/
-.coverage
-.coverage.*
-.cache
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-.tox/
-nox/
-.venv/
-venv/
-.env
-.env.local
-.env.*
-!d6eb8ac1a67fd148.yml
-!serverless_template.yml
 ```
