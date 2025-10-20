@@ -1,33 +1,5 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
-
-# Dependencies
-Packages/
-.build/
-.swift-version
-
-# Environment
-.env
-.env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.yml
+*.yaml
 ```
