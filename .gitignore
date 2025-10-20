@@ -1,17 +1,18 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.terraform.lock.hcl
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -21,23 +22,10 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg-info/
-.eggs/
-dist/
-build/
-*.egg
+# OS
+.DS_Store
+Thumbs.db
 ```
