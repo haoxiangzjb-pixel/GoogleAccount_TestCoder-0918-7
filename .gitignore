@@ -1,20 +1,26 @@
 ```
 # Compiled and build artifacts
-*.class
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
-# Dependencies and build systems
-.gradle/
+# Dependencies and build directories
 build/
 dist/
+*.dist/
+*.build/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -25,21 +31,13 @@ dist/
 *.swp
 *.swo
 
-# Coverage and testing
-.coverage
+# Coverage and test results
 coverage/
 htmlcov/
+.coverage
+*.coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
