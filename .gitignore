@@ -1,23 +1,50 @@
 ```
-# Compiled and build artifacts
-*.class
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
 
 # Dependencies
-target/
-build/
-.gradle/
+.julia/
+.julia-*/
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.lib
+*.a
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# MyPy cache
+.mypy_cache/
+.pytest_cache/
 ```
