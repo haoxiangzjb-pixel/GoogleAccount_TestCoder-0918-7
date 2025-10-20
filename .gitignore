@@ -1,43 +1,30 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
+# Visual Basic/Office files
+*.bas
+*.vba
+*.frm
+*.cls
+*.vbp
+*.ds
+*.tlb
+*.olb
+
+# Office/COM related
 *.dll
-*.so
-*.a
-*.lib
-*.dylib
+*.tlh
+*.tli
 
-# MATLAB specific
-*.mat
-*.fig
-*.mlock
-@*/
-
-# Build directories
-build/
-dist/
-out/
-bin/
-
-# Dependencies
-+*/
-private/
-
-# Logs and temp files
-*.log
+# Backup and temp files
+*.~*
+*.bak
 *.tmp
-*.temp
-*.cache
+*~
+```
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+Wait, I need to reconsider. The files being added are `.bas` files which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
 
-# System files
-.DS_Store
-Thumbs.db
+The `.bas` files are Visual Basic source files, which should be tracked in version control.
+
+```
+
 ```
