@@ -1,1 +1,39 @@
-(empty)
+```
+# JSON files that might be temporary or generated
+*.json
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
