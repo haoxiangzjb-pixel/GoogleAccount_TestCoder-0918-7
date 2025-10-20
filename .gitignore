@@ -1,8 +1,4 @@
 ```
-# JSON files that might be temporary or generated
-*.json
-
-# Backup in case the specific files are temporary
-42hu3rtaeo54rbty.json
-api_response.json
+# Assembly files - no build artifacts detected in changes
+# Only source assembly files present, no temp files or artifacts to ignore
 ```
