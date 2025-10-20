@@ -1,1 +1,25 @@
-(circle_area_78945.f90 is a source code file, and no build artifacts, dependencies, or temporary files are present in the changes)
+```
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+build/
+.dart_tool/
+
+# Dependencies
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
