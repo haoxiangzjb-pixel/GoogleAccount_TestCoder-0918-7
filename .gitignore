@@ -1,24 +1,18 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-*.lock
-Gemfile.lock
-.ruby-version
-.bundle/
-.vendor/
-
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.dSYM/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/bundle/
-.bundle/
+Pods/
+Carthage/
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -28,7 +22,7 @@ vendor/bundle/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
