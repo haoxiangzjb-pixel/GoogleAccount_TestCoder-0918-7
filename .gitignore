@@ -1,14 +1,15 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Erlang/OTP
+*.beam
+*.app
+ebin/
+deps/
+_build/
+erl_crash.dump
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+rebar3
+rebar.lock
 
 # Logs and temp files
 *.log
@@ -18,23 +19,15 @@ node_modules/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
 ```
