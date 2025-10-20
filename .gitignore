@@ -1,32 +1,32 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Zig build artifacts
+zig-cache/
+*.zig-cache
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Testing
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+# Dependencies
+zig-*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
-.venv/
-venv/
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
 ```
