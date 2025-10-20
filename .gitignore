@@ -1,8 +1,15 @@
 ```
-# SQL query files - assuming these might be generated or temporary
-*.sql
+# Backup and temporary files
+*~
+*.bak
+*.tmp
 
-# If these are specific query files that are generated, keep them ignored
-query_users_orders.sql
-s3jyhpesng.sql
+# Perl-specific
+*.pl.bak
+*.pl~
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
