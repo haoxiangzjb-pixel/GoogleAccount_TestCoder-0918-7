@@ -1,23 +1,64 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
 # Dependencies
-.venv/
-venv/
+node_modules/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Package lock file
+package-lock.json
 
-# Environment
+# Build artifacts and compiled files
+*.js.map
+*.min.js
+dist/
+build/
+coverage/
+
+# Environment files
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test files
+*.test.js
+test_*.js
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
