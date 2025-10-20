@@ -1,23 +1,8 @@
 ```
-# Compiled files
-*.class
-
-# Temp files
-*.tmp
+target/
+**/*.rs.bk
 *.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
+*.tmp
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
