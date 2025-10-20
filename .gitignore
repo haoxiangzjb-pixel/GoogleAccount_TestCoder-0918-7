@@ -1,29 +1,33 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
+# Compiled files
 *.hi
-*.chi
-*.chs
+*.o
 
 # Dependencies
-.stack-work/
 .cabal-sandbox/
-cabal-dev/
 dist/
 dist-newstyle/
-build/
+.stack-work/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*~
 ```
