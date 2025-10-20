@@ -1,22 +1,11 @@
 ```
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# Compiled and build artifacts
+*.css
+!*.css
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-pyvenv.cfg
-pip-log.txt
-pip-delete-this-directory.txt
+# Temp files and cache
+*.tmp
+*.temp
 
 # Logs
 *.log
@@ -25,14 +14,22 @@ pip-delete-this-directory.txt
 .env
 .env.local
 .env.*
-.env.local.*
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
 ```
