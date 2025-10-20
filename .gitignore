@@ -1,29 +1,43 @@
 ```
-# Dart-specific ignores
-.dart_tool/
-.dart_server/
-.buildlog
-.packages
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-pubspec.lock
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# OS generated files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
