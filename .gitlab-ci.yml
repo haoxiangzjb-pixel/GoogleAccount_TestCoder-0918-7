@@ -1,0 +1,27 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Test job definition
+test_job:
+  stage: test
+  image: node:16  # Using Node.js image as an example
+  before_script:
+    - npm install  # Install dependencies
+  script:
+    - npm test     # Run tests
+  artifacts:
+    when: always
+    paths:
+      - coverage/  # Save coverage reports if generated
+    expire_in: 1 week
+  coverage: '/Lines\s+\:\s+(\d+\.\d+\%)/'  # Parse coverage from test output if available
+
+# Alternative test job for Python projects
+# python_test_job:
+#   stage: test
+#   image: python:3.9
+#   before_script:
+#     - pip install -r requirements.txt
+#   script:
+#     - python -m pytest tests/
