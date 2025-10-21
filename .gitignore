@@ -1,22 +1,13 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
+#Compiled and build artifacts
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
 *.zip
 *.gz
 *.tar
@@ -39,4 +30,27 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+dist/
+build/
+target/
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+*.env.*
+.env
+.env.local
+.venv/
+venv/
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
