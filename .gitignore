@@ -1,159 +1,13 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.cache/
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-*.git/
-!.git/
-*.gitignore
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-.nyc_output/
-coverage/
-.nyc_output/
-coverage/
-*.lcov
-
-# Go
-*.a
-*.o
-*.so
-*.out
-*.test
-*.prof
-vendor/
-
-# Java
 *.class
-*.jar
-*.war
-*.ear
-*.zip
-target/
-.gradle/
-build/
-!build/
-build/
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-
-# C/C++
 *.o
 *.obj
-*.out
-*.a
-*.lib
+*.exe
 *.dll
 *.so
-*.dylib
-*.exe
-*.swp
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
-
-# Ruby
-*.gem
-*.rbc
-.bundle/
-.config/
-.yardoc/
-_yardoc/
-doc/
-.rdoc
-.rspec
-coverage/
-spec/reports/
-spec/examples.txt
-test/tmp/
-test/version_tmp/
-tmp/
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
-
-# Rust
-target/
-*.crates.toml
-*.crates2.json
-Cargo.lock
-
-# Julia
-.julia/
-*.ji
-*.mem
+*.a
 *.out
-*.log
-.DS_Store
-Thumbs.db
-
-# Zig
-zig-cache/
-zig-out/
-
-# Compression
 *.zip
 *.gz
 *.tar
@@ -177,11 +31,32 @@ zig-out/
 *.tar.xz
 *.tar.zst
 
-# Images (not ignored as per rules)
-# *.png
-# *.jpg
-# *.jpeg
-# *.bmp
-# *.gif
-# *.webm
-```
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
