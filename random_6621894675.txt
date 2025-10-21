@@ -1,0 +1,2 @@
+Integer 1 after swap: 20
+Integer 2 after swap: 10
