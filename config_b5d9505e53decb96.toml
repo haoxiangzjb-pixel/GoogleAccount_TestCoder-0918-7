@@ -1,0 +1,26 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret"
+database_name = "myapp_db"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = true
+max_connections = 100
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+cache_ttl = 3600
+enable_auth = true
+auth_method = "jwt"
