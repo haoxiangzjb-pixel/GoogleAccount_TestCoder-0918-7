@@ -1,0 +1,40 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+test_job:
+  stage: test
+  script:
+    - echo "Running tests..."
+    - # Add your test commands here, for example:
+    - # npm test
+    - # pytest
+    - # ./gradlew test
+  artifacts:
+    when: always
+    paths:
+      - test-results.xml  # Example path for test results
+    expire_in: 1 week
+  coverage: '/Coverage: \d+\.\d+%/'
+
+# Example of different test jobs for different environments
+unit_tests:
+  stage: test
+  script:
+    - echo "Running unit tests..."
+    - echo "Unit tests completed successfully"
+  only:
+    - main
+    - develop
+
+integration_tests:
+  stage: test
+  script:
+    - echo "Running integration tests..."
+    - echo "Integration tests completed successfully"
+  except:
+    - schedules
+
+# Global variables
+variables:
+  GIT_STRATEGY: clone
