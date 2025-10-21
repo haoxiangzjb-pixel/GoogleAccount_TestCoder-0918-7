@@ -1,6 +1,5 @@
 # Compiled and build artifacts
 *.pyc
-*.class
 *.o
 *.obj
 *.exe
@@ -8,6 +7,7 @@
 *.so
 *.a
 *.out
+*.class
 *.zip
 *.gz
 *.tar
@@ -38,10 +38,10 @@ venv/
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
 target/
 .gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors and IDEs
 .vscode/
@@ -56,7 +56,7 @@ target/
 .env.local
 .env.*
 
-# Coverage and test reports
+# Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
