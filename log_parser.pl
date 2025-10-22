@@ -51,7 +51,7 @@ sub save_results_to_file {
     print $fh "use strict;\n";
     print $fh "use warnings;\n\n";
     print $fh "# 错误统计结果\n";
-    print $fh "my \%error_counts = (\n";
+    print $fh "my %error_counts = (\n";
     
     for my $error_type (sort keys %$results_ref) {
         print $fh "    '$error_type' => $results_ref->{$error_type},\n";
@@ -60,7 +60,7 @@ sub save_results_to_file {
     print $fh ");\n\n";
     print $fh "# 打印结果\n";
     print $fh "print \"错误统计结果:\\n\";\n";
-    print $fh "for my \$error_type (sort keys \%error_counts) {\n";
+    print $fh "for my \$error_type (sort keys %error_counts) {\n";
     print $fh "    print \"\$error_type: \$error_counts{\$error_type}\\n\";\n";
     print $fh "}\n";
     
