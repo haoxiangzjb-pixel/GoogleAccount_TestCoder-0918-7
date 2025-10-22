@@ -1,31 +1,9 @@
-```gitignore
-# R-specific build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Plots and generated images (if they are build artifacts)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.svg
-*.pdf
-
-# Temporary files
-*.tmp
-*~
-.swp
-.swo
-
-# Environment files
+17hn3eqto7.db
+umf0z93c07.py
+*.db
+*.pyc
+__pycache__/
+venv/
 .env
 .env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-```
+.env.*
