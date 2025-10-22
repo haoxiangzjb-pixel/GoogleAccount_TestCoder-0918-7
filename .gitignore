@@ -1,43 +1,32 @@
-```
-# Compiled Python files
+```gitignore
+#Compiled and build artifacts
 *.pyc
 __pycache__/
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Dependencies
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.out
+#Dependencies
 .venv/
 venv/
 node_modules/
-
-# Build artifacts
-dist/
-build/
 target/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# System files
-.DS_Store
-Thumbs.db
+.gradle/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+#Environment
+.env
+.env.local
+.env.*
+#Editors
+.vscode/
+.idea/
+#Original rules preserved
+*.log
 ```
