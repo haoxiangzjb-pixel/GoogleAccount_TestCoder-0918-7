@@ -1,32 +1,17 @@
-```
-# Zig build artifacts
-zig-cache/
-*.zig-cache
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies
-zig-*/
+# Vue components
+*.vue
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-```
+# Environment
+.env
+.env.local
+.env.*
