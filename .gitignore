@@ -1,1 +1,10 @@
-Nothing should be ignored in this case, as only a single Julia source file was added without any build artifacts, dependencies, or temporary files.
+# Temporary or backup files
+backup_script.sh
+fANgS2yCtgZSWcUK
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
