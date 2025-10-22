@@ -1,50 +1,16 @@
-```
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+# Backup files
+*.bak
 
-# Dependencies
-.libs/
-lib/
-libs/
+# Shell scripts
+*.sh
 
-# Build directories
-build/
-dist/
-target/
-
-# Gradle
-.gradle/
-.gradle/
-!gradle/
-gradle/
-
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 *.swo
 
-# Logs
-*.log
-
 # Environment
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# OS
-.DS_Store
-Thumbs.db
-```
+.env.*
