@@ -1,57 +1,13 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
+.nx/nX7QfSbQfOeoWYibD.ini
 .env.local
-.env.*
-
-# Editors
 .vscode/
 .idea/
+*.log
+*.tmp
 *.swp
 *.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# Build directories
-dist/
-build/
-target/
-*.class
-*.o
-*.obj
-*.a
-*.lib
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# OS generated files
 .DS_Store
 Thumbs.db
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -74,14 +30,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-
-# MyPy
-.mypy_cache/
-
-# PyTest
-.pytest_cache/
-
-```
