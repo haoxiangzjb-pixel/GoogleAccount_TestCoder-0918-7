@@ -1,0 +1,19 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random filename
+      set_fact:
+        random_filename: "copied_file_{{ 100000 | random }}.txt"
+
+    - name: Copy file with random name
+      copy:
+        src: source_file.txt
+        dest: "{{ random_filename }}"
+        backup: yes
+      delegate_to: localhost
+
+    - name: Display the random filename
+      debug:
+        msg: "File copied to {{ random_filename }}"
