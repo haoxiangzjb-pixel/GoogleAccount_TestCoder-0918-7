@@ -1,52 +1,17 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies
-build/
+node_modules/
 dist/
-*.out
-
-# Logs and temp files
+build/
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-.Python
-*.pyd
-
-# System files
+*.swo
 .DS_Store
 Thumbs.db
-
-# Compression
 *.zip
 *.gz
 *.tar
@@ -69,4 +34,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
