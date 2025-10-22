@@ -1,25 +1,2 @@
 ```
-# Temporary Ansible files
-*.retry
-*.tmp
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
 ```
