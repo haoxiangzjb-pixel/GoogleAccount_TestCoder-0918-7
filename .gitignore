@@ -1,15 +1,11 @@
-```
-# LaTeX build artifacts
-*.aux
+# Shell scripts
+*.sh
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
