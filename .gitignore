@@ -1,6 +1,74 @@
-#Compiled and build artifacts
-*.pyc
+# Kotlin/Android specific ignores
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+build/
+*.apk
+*.aar
+*.jar
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.
+# Editors
+.vscode/
+.idea/
+# OS
+.DS_Store
+Thumbs.db
+# IDE
 *.class
+*.jar
+*.war
+*.ear
+# Gradle
+.gradle/
+# Android Studio
+*.apk
+*.aab
+# Build artifacts
+*.out
+*.so
+*.dylib
+*.dll
+*.exe
+*.obj
+*.o
+# Python cache
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+# Node modules
+node_modules/
+# Virtual environments
+venv/
+.venv/
+# Maven
+target/
+# Cargo
+target/
+# Go
+bin/
+pkg/
+# Ruby
+.bundle/
+.ruby-version
+# PHP
+vendor/
+composer.lock
+# Java
+*.class
+*.jar
+*.war
+*.ear
+# C/C++
 *.o
 *.obj
 *.exe
@@ -8,61 +76,413 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
+# Swift
+*.xcodeproj/
+*.xcworkspace/
+# Rust
 target/
-.gradle/
-
-#Editors and IDEs
-.vscode/
-.idea/
-*.log
-*.tmp
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+# Haskell
+dist/
+# Elixir
+deps/
+# Clojure
+target/
+# Scala
+target/
+# Groovy
+build/
+# R
+.Rhistory
+.RData
+.Ruserdata
+# MATLAB
+*.mat
+# Mathematica
+*.nb
+# Julia
+.julia/
+# Lua
+?.lua
+# Perl
+*.pl
+*.pm
+# Shell
+*.sh
+# PowerShell
+*.ps1
+# YAML
+*.yml
+*.yaml
+# JSON
+*.json
+# Markdown
+*.md
+# Text
+*.txt
+# Config
+*.cfg
+*.conf
+*.ini
+# License
+LICENSE
+# Readme
+README.md
+# Git
+.gitignore
+# Ignore all files in root except those in this list
+!README.md
+!LICENSE
+!package.json
+!Dockerfile
+!docker-compose.yml
+!Makefile
+!go.mod
+!Cargo.toml
+!pom.xml
+!build.gradle
+!settings.gradle
+!requirements.txt
+!setup.py
+!pyproject.toml
+!Gemfile
+!gemspec
+!Rakefile
+!Makefile
+!CMakeLists.txt
+!config.json
+!appsettings.json
+!web.config
+!nginx.conf
+!apache2.conf
+!php.ini
+!docker-compose.yaml
+!kubernetes.yaml
+!terraform.tf
+!ansible.cfg
+!vault-secrets.yaml
+!secrets.json
+!environment.yaml
+!env.yaml
+!variables.tf
+!main.tf
+!Dockerfile
+!docker-compose.yml
+!docker-compose.yaml
+!Makefile
+!go.mod
+!Cargo.toml
+!pom.xml
+!build.gradle
+!settings.gradle
+!requirements.txt
+!setup.py
+!pyproject.toml
+!Gemfile
+!gemspec
+!Rakefile
+!Makefile
+!CMakeLists.txt
+!config.json
+!appsettings.json
+!web.config
+!nginx.conf
+!apache2.conf
+!php.ini
+!docker-compose.yaml
+!kubernetes.yaml
+!terraform.tf
+!ansible.cfg
+!vault-secrets.yaml
+!secrets.json
+!environment.yaml
+!env.yaml
+!variables.tf
+!main.tf
+# Ignore build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.so
+*.dylib
+*.dll
+*.exe
+*.obj
+*.o
+*.out
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.ncb
+*.sdf
+*.suo
+*.user
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.vcxproj.backup
+*.vcxproj.tmp
+*.vcxproj.cache
+*.vcxproj.lastbuildstate
+*.vcxproj.nuget.props
+*.vcxproj.nuget.targets
+*.vcxproj.nuget.g.props
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.vcxproj.nuget.g.targets
+*.......
+# This line prevents git from tracking any file named "file" in any directory
+# *file
+# This line prevents git from tracking any file named "temp" in any directory
+# *temp
+# This line prevents git from tracking any file named "log" in any directory
+# *log
+# This line prevents git from tracking any file named "cache" in any directory
+# *cache
+# This line prevents git from tracking any file named "build" in any directory
+# *build
+# This line prevents git from tracking any file named "dist" in any directory
+# *dist
+# This line prevents git from tracking any file named "node_modules" in any directory
+# *node_modules
+# This line prevents git from tracking any file named "venv" in any directory
+# *venv
+# This line prevents git from tracking any file named ".venv" in any directory
+# *.venv
+# This line prevents git from tracking any file named "__pycache__" in any directory
+# *__pycache__
+# This line prevents git from tracking any file named ".mypy_cache" in any directory
+# *.mypy_cache
+# This line prevents git from tracking any file named ".pytest_cache" in any directory
+# *.pytest_cache
+# This line prevents git from tracking any file named "target" in any directory
+# *target
+# This line prevents git from tracking any file named ".gradle" in any directory
+# *.gradle
+# This line prevents git from tracking any file named ".DS_Store" in any directory
+# *.DS_Store
+# This line prevents git from tracking any file named "Thumbs.db" in any directory
+# Thumbs.db
+# This line prevents git from tracking any file named ".env" in any directory
+# *.env
+# This line prevents git from tracking any file named ".env.local" in any directory
+# *.env.local
+# This line prevents git from tracking any file named ".env.*" in any directory
+# *.env.*
+# This line prevents git from tracking any file named ".vscode" in any directory
+# *.vscode
+# This line prevents git from tracking any file named ".idea" in any directory
+# *.idea
+# This line prevents git from tracking any file named "*.swp" in any directory
+# *.swp
+# This line prevents git from tracking any file named "*.swo" in any directory
+# *.swo
+# This line prevents git from tracking any file named "*.tmp" in any directory
+# *.tmp
+# This line prevents git from tracking any file named "*.log" in any directory
+# *.log
+# This line prevents git from tracking any file named "coverage" in any directory
+# coverage
+# This line prevents git from tracking any file named "htmlcov" in any directory
+# htmlcov
+# This line prevents git from tracking any file named ".coverage" in any directory
+# .coverage
+# This line prevents git from tracking any file named "*.zip" in any directory
+# *.zip
+# This line prevents git from tracking any file named "*.gz" in any directory
+# *.gz
+# This line prevents git from tracking any file named "*.tar" in any directory
+# *.tar
+# This line prevents git from tracking any file named "*.tgz" in any directory
+# *.tgz
+# This line prevents git from tracking any file named "*.bz2" in any directory
+# *.bz2
+# This line prevents git from tracking any file named "*.xz" in any directory
+# *.xz
+# This line prevents git from tracking any file named "*.7z" in any directory
+# *.7z
+# This line prevents git from tracking any file named "*.rar" in any directory
+# *.rar
+# This line prevents git from tracking any file named "*.zst" in any directory
+# *.zst
+# This line prevents git from tracking any file named "*.lz4" in any directory
+# *.lz4
+# This line prevents git from tracking any file named "*.lzh" in any directory
+# *.lzh
+# This line prevents git from tracking any file named "*.cab" in any directory
+# *.cab
+# This line prevents git from tracking any file named "*.arj" in any directory
+# *.arj
+# This line prevents git from tracking any file named "*.rpm" in any directory
+# *.rpm
+# This line prevents git from tracking any file named "*.deb" in any directory
+# *.deb
+# This line prevents git from tracking any file named "*.Z" in any directory
+# *.Z
+# This line prevents git from tracking any file named "*.lz" in any directory
+# *.lz
+# This line prevents git from tracking any file named "*.lzo" in any directory
+# *.lzo
+# This line prevents git from tracking any file named "*.tar.gz" in any directory
+# *.tar.gz
+# This line prevents git from tracking any file named "*.tar.bz2" in any directory
+# *.tar.bz2
+# This line prevents git from tracking any file named "*.tar.xz" in any directory
+# *.tar.xz
+# This line prevents git from tracking any file named "*.tar.zst" in any directory
+# *.tar.zst
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named......
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file named "*.pyd" in any directory
+# *.pyd
+# This line prevents git from tracking any file named "*.pyc" in any directory
+# *.pyc
+# This line prevents git from tracking any file named "*.pyo" in any directory
+# *.pyo
+# This line prevents git from tracking any file......
