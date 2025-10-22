@@ -1,31 +1,3 @@
-```gitignore
-# R-specific build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
+# Generated Julia scripts - no build artifacts, dependencies, or temp files to ignore
 
-# Plots and generated images (if they are build artifacts)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.svg
-*.pdf
-
-# Temporary files
-*.tmp
-*~
-.swp
-.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# System files
-.DS_Store
-Thumbs.db
-```
+# No ignores needed for this project type.
