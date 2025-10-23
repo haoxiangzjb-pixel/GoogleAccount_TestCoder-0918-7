@@ -1,63 +1,13 @@
-```
-# TypeScript/JavaScript build artifacts
-*.tsbuildinfo
-*.js.map
-*.ts.map
-
-# Generated files
-OrderStatus_*.ts
-
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Build outputs
-dist/
-build/
-target/
-out/
-lib/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# Python
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Compiled files
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -76,8 +26,33 @@ __pycache__/
 *.Z
 *.lz
 *.lzo
-
-# System files
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+*.env.*
+*.env
+.env.local
 .DS_Store
 Thumbs.db
-```
+.coverage
+coverage/
+htmlcov/
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+#Editors
+.vscode/
+.idea/
