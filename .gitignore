@@ -41,10 +41,10 @@ venv/
 .env.local
 .env.*
 .julia/
+.julia-*
 .julia-*/
-.julia/packages/
-.julia/artifacts/
-.julia/registries/
+julia-*/
+zig*/
 target/
 .gradle/
 .mypy_cache/
@@ -64,3 +64,5 @@ build/
 coverage/
 htmlcov/
 .coverage
+.DS_Store
+Thumbs.db
