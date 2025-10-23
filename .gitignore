@@ -1,44 +1,59 @@
-```
-# Compiled files
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
-
-# Build artifacts
-build/
-dist/
-.nimcache/
-
-# Dependencies
-.nimble/
-nimbledeps/
-
-# Logs and temp files
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
 *.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
 .DS_Store
 Thumbs.db
-```
+
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Environment files
+.env
+.env.local
+.env.*
