@@ -1,19 +1,22 @@
 ```
 # Compiled and build artifacts
-*.css
-!*.css
+*.o
+*.obj
+*.hi
+*.dyn_o
 
-# Temp files and cache
-*.tmp
-*.temp
+# Dependencies
+.stack-work/
+cabal-dist/
+dist/
+dist-newstyle/
+*.cabal.project.local
+cabal.project.local~
 
-# Logs
+# Logs and temp files
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+*.tmp
+*.swp
 
 # Editors
 .vscode/
@@ -21,15 +24,18 @@
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build directories
-dist/
-build/
-target/
+# Haskell specific
+.hie
+*.dump-*
+*.eventlog
+*.prof
+*.v1hi
+*.v2hi
+*.dyn_hi
+*.p_hi
+*.p_o
+*.s
+*.hcr
+*.cache
+*.ghc.environment.*
 ```
