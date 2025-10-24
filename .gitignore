@@ -1,66 +1,55 @@
-#Compiled and build artifacts
+```
+# Temporary files
+*.tmp
+*.temp
+tmp.*
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
 *.pyc
-*.class
-*.o
-*.obj
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+
+# Build artifacts
+dist/
+build/
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
-*.log
-*.tmp
-*.swp
-*.swo
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# OS generated files
+.DS_Store
+Thumbs.db
 
-#Editors and IDEs
-.vscode/
-.idea/
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#Coverage and test artifacts
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-#System files
-.DS_Store
-Thumbs.db
+# Dependency directories
+node_modules/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+```
