@@ -1,18 +1,19 @@
 ```
 # Compiled and build artifacts
-*.js
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
