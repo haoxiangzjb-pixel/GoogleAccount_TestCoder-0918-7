@@ -1,3 +1,41 @@
 ```
+# Generated from file changes
+# Protobuf files and generated code
+*.proto
+*.pb.go
+*.py
+*.js
+*.java
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
