@@ -1,36 +1,69 @@
-```r
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata/
-
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.tiff
-*.svg
-
-# Temporary files
-*.tmp
-*~
 ```
+# Environment files
+.env
+.env.local
+*.env.*
 
-Wait, I need to reconsider. The scatter plot image file `scatter_plot_9982.png` might be a generated output that should be ignored, but since it's part of the added files and could be a legitimate output file that should be tracked, and the rules state not to ignore image files unless clearly generated or sensitive, I should not ignore all image files by default.
+# Configuration files (if they contain sensitive data)
+*.json
 
-Actually, looking again at the rule: "If the list of file changes contains image-type file,such as '.png', '.jpg', '.jpeg', '.bmp', '.gif', '.webm', don't add them into .gitignore." Since there's a `.png` file in the added files, I should not add image file patterns to .gitignore.
-
-```r
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata/
-
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
-*~
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.class
+*.o
+*.obj
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
