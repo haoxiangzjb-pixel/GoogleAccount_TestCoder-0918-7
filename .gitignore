@@ -1,3 +1,4 @@
-```xml
-*.xml
+```
+# Swap data files
+swap_data_*.txt
 ```
