@@ -1,15 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-find_max
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Output files
-*.txt
-```
+Nothing needs to be added to .gitignore since the changes only include source code files (.py, .rb) which should not be ignored.
