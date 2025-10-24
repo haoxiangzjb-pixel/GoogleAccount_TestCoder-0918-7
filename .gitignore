@@ -1,5 +1,25 @@
 ```
-# Swap data files
-swap_data_*.txt
-swap_template
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+.zig-cache/
+zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
