@@ -1,17 +1,17 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 
 # Dependencies
-.zig-cache/
-zig-cache/
+Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -21,9 +21,15 @@ zig-cache/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
