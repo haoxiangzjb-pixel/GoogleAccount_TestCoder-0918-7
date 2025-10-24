@@ -1,21 +1,27 @@
-```
-# R plot outputs
-Rplots.pdf
-*.png
-
-# Dependencies
-.libPaths/
-library/
-
-# Temporary files
+```bash
+# PowerShell temporary files
 *.tmp
 *.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
 
-# Environment
-.Rprofile
-.RData
-.Rhistory
+# Backup files
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
