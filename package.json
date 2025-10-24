@@ -1,5 +1,15 @@
 {
+  "name": "hello-world-function",
+  "version": "1.0.0",
+  "description": "A simple Google Cloud Function",
+  "main": "gcf_hello_world_function.js",
+  "scripts": {
+    "start": "node gcf_hello_world_function.js"
+  },
   "dependencies": {
-    "express": "^5.1.0"
+    "@google-cloud/functions-framework": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=14"
   }
 }
