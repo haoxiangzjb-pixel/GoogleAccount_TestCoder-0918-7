@@ -1,32 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
+# Configuration and compose files
+*.yml
+*.yaml
 
-# Dependencies
-.gem/
-vendor/bundle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Ruby specific
-*.gem
-.bundle/
-.ruby-version
+# Docker
+docker-compose-*.yml
 ```
