@@ -1,1 +1,15 @@
-Nothing to ignore - the added file 'factorial_method_12345.rb' is a source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Executables
+max_finder
+# Logs and temp files
+*.tmp
+*.log
+# Environment
+.env
+.env.local
+*.env.*
+```
