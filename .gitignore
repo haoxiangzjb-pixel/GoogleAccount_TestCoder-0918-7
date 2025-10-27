@@ -1,48 +1,25 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Executables
+test_swap
+swap_template
+
+# Temporary swap result files
+swap_result_*.txt
+
+# Build artifacts
 *.o
 *.obj
 *.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
+*.exe
+*.dll
 *.so
-*.egg-info/
-dist/
-build/
-*.egg
+*.a
 
-# System files
-.DS_Store
-Thumbs.db
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 ```
