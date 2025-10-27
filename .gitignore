@@ -1,18 +1,23 @@
-# Assembly files
-*.asm.out
-*.o
-*.obj
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+```
+# Compiled and build artifacts
+*.zig
+zig-cache/
+zig-out/
+
+# Dependencies
+zig-*/
+
+# Logs and temp files
 *.log
 *.tmp
-# System
-.DS_Store
-Thumbs.db
+*.swp
+
 # Environment
 .env
 .env.local
-.env.
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
