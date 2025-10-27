@@ -1,4 +1,1 @@
-```
-# Assembly files - no build artifacts detected in changes
-# Only source assembly files present, no temp files or artifacts to ignore
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single Fortran source file (.f90) which is a source code file that should not be ignored.
