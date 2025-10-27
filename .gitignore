@@ -1,6 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-compile_info_*.ex
-macro_debug.ex
-```
+Nothing to output - the change list contains only a source code file (.nim) and no build artifacts, dependencies, or temp files that need to be ignored.
