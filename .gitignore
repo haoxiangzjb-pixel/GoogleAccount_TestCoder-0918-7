@@ -1,3 +1,4 @@
-(car.dart is a source code file, so no files in the changeset require ignoring)
-
-(empty — output nothing)
+```gitignore
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config files present
+```
