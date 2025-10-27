@@ -1,1 +1,43 @@
-Nothing to output - the change list contains only a source code file (.kt) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# OCaml specific
+_dbuild/
+*.native
+*.byte
+*.top
+*.annot
+*.cmt
+*.cmti
+*.merlin
+
+# Dependencies
+.opam/
+.dune/
+esy.lock/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
