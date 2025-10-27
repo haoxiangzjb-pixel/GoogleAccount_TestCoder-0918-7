@@ -1,43 +1,51 @@
 ```
-# JSON files that might be generated
-*.json
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Python
-__pycache__/
+# Compiled and binary files
+*.ex
 *.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build artifacts
-dist/
-build/
-target/
+*.class
+*.o
+*.obj
 *.out
 *.exe
 *.dll
 *.so
 *.a
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -62,8 +70,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
 ```
