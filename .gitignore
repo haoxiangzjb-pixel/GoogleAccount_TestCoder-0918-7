@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided changes. The only added file is a source code file (.java) which should not be ignored.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Temporary/filtered files
+*filtered_data_*.py
+```
