@@ -1,24 +1,59 @@
-```gitignore
-#Compiled and build artifacts
+```
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
 dist/
 build/
-#Dependencies
+target/
+*.class
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
 .venv/
 venv/
 node_modules/
-#Logs and temp files
+.npm/
+.yarn/
+.pip/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.julia/
+julia-*/
+zig*/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-#Environment
+*.swo
+*.bak
+*.~
+*~
+
+# Environment
 .env
 .env.local
-.env.
-#Editors
+.env.*
+.envrc
+
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build systems
+.gradle/
+.cargo/
+.go/
 ```
