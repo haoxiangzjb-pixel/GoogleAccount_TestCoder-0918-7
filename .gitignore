@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file 'pbJ5YmemkmFw0H4H.kt' appears to be a Kotlin source file, which should be tracked in version control.
+```
+# Puppet-related ignores
+*.pp.bak
+*.pp~
+*.rb.bak
+*.rb~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+```
