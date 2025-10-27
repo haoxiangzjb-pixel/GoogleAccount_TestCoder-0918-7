@@ -1,4 +1,8 @@
 ```
 # CI/CD
-.github/workflows/
+.gitlab-ci.yml
+
+# YAML files
+*.yml
+*.yaml
 ```
