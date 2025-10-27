@@ -1,5 +1,4 @@
-```bash
-# Temporary scripts generated at runtime
-memory_check_*.sh
-generate_random_memory_script.sh
+```yaml
+# Config file for nginx deployment
+!nginx-deployment.yaml
 ```
