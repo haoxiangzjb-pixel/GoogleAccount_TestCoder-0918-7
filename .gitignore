@@ -1,32 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
+# Compiled files
+*.pp
 
-# Dependencies
-.gem/
-vendor/bundle/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Ruby specific
-*.gem
-.bundle/
-.ruby-version
+# Logs
+*.log
 ```
