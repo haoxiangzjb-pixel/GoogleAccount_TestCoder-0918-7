@@ -1,1 +1,7 @@
-Nothing to ignore - only a Ruby source file was added.
+```
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
+
+# Original rules preserved
+```
