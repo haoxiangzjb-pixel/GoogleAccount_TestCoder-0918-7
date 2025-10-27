@@ -1,3 +1,4 @@
-(thrift file is a source file, no build artifacts or temp files detected)
-
-(empty - output nothing)
+```
+# Compiled and build artifacts
+*.pp
+```
