@@ -1,11 +1,5 @@
-```
-# Compiled files
-*.pp
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+```yaml
+# Example configuration for nginx deployment
+# This file is intentionally left empty as nginx-deployment.yaml is a source file
+# that should be tracked in version control
 ```
