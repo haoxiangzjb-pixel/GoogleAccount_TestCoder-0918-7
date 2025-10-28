@@ -1,16 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.solc
+*.json
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
