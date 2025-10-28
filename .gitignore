@@ -1,62 +1,44 @@
-# Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```yaml
+# Kubernetes/Docker related
+*.yaml
+*.yml
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
+# If this is a Kubernetes deployment, ignore potential build artifacts
 build/
-.mypy_cache/
-.pytest_cache/
+dist/
 target/
-.gradle/
 
-# Editors and IDEs
+# Common temp files
+*.tmp
+*.log
+
+# Editor files
 .vscode/
 .idea/
 *.swp
-*.swo
-*.log
-*.tmp
 
 # Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+# Python artifacts (if Python project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js (if Node project)
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# Build directories (common across languages)
+build/
+dist/
+target/
+out/
+```
