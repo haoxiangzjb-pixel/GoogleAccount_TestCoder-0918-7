@@ -1,9 +1,12 @@
-```gitignore
-# PowerShell related
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -18,4 +21,11 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
 ```
