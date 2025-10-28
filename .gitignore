@@ -1,3 +1,22 @@
 ```
+# Environment files
+.env
+.env.local
+*.env.*
 
+# Temporary and backup files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup and test files
+*iXuePr70mcRHfgP2*
+test_file.txt
 ```
