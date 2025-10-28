@@ -2,15 +2,11 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-*.o.d
 *.out
 
-# Dependencies and build directories
-obj/
-build/
-dist/
-target/
+# Dependencies
+julia-*/
+*.jl.c
 
 # Logs and temp files
 *.log
