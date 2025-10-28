@@ -1,9 +1,42 @@
 ```
-# Configuration and YAML files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.js.map
+*.min.js
+*.bundle.js
 
-# But preserve the specific YAML files that were added
-!ghi14me82h.yml
-!restart_service_playbook.yml
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
