@@ -1,38 +1,28 @@
 ```
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# Lua-specific ignores
+*.lua.c
+*.luac
+.luacache
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv*/
-pyvenv.cfg
-pip-log.txt
-pip-delete-this-directory.txt
+# Dependencies
+?.rockspec
+lua_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
-.env.local.*
+*.env.*
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 ```
