@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile
+# Compiled and build artifacts
+*.css
 ```
