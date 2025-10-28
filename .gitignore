@@ -1,26 +1,32 @@
 ```
-# Dependencies
-node_modules/
+# Configuration and test files
+*.yml
+*.yaml
+*.config
+*.conf
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
 *.swp
 *.swo
 
-# Build artifacts
-dist/
-build/
-target/
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
 # Python
 __pycache__/
@@ -34,24 +40,32 @@ venv/
 pip-log.txt
 pip-delete-this-directory.txt
 .tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
+.coverage*
+.nosetests*
+
+# Build results
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg-info/
+
+# Testing
 .pytest_cache/
+.mypy_cache/
 .hypothesis/
 
-# System files
-.DS_Store
-Thumbs.db
+# CI/CD
+.gitlab-ci.yml
+.gitlab/
 
-# Package lock files
-package-lock.json
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Compressed files
 *.zip
