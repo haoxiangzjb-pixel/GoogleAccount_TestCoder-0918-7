@@ -1,1 +1,20 @@
-Nothing should be ignored based on the provided file changes. The added file `print_numbers.go` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.ex
+*.exs
+*.zip
+compile_info_*.ex
+
+# Dependencies
+elixir-precompiled.zip
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+```
