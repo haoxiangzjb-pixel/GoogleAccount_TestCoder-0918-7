@@ -1,24 +1,11 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-ebin/
-deps/
-
-# Logs and temp files
-*.log
+*.pyc
+__pycache__/
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+*.log
 .env
 .env.local
 *.env.*
+.vscode/
+.idea/
 ```
