@@ -1,9 +1,7 @@
-```gitignore
-# Image files (if generated/computed)
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webm
+```
+# Environment files
+.env
+.env.local
+*.env.*
+db_config_*.ini
 ```
