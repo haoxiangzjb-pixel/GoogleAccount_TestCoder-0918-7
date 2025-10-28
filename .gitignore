@@ -1,4 +1,3 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files should be committed as they are source files
+*.json
 ```
