@@ -1,3 +1,17 @@
 ```
+# Temporary files
 *.tmp
+tmp*/
+
+# Puppet related
+*.pp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
