@@ -1,34 +1,24 @@
 ```
-# Docker-related
-Dockerfile*
+# Kubernetes/Docker artifacts
+*.yaml
+*.yml
 
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# If this is a Kubernetes project with build artifacts
+build/
+dist/
+target/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -38,6 +28,8 @@ build/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
