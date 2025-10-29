@@ -1,5 +1,5 @@
 ```
-# Build artifacts
+# Temporary compilation files
 *.o
 *.obj
 *.out
@@ -8,17 +8,18 @@
 *.so
 *.a
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-dist/
+# Build directories
 build/
+dist/
+target/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
 
 # Editor/IDE files
 .vscode/
@@ -27,25 +28,28 @@ build/
 *.swo
 *.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
 .env
-.env.local
-*.env.*
 
-# Logs
-*.log
+# Node.js
+node_modules/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.war
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -65,4 +69,26 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# C/C++
+*.a
+*.so
+*.dylib
+*.dll
+*.obj
+*.o
+*.out
+*.exe
+*.ilk
+*.pdb
+*.lib
+*.sln
+*.suo
+
+# Other common build artifacts
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 ```
