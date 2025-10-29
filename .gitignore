@@ -1,24 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# If this is a temporary query file, you might want to ignore it
+# Otherwise, remove this line if the SQL file is part of the source code
+users_query_*.sql
 ```
