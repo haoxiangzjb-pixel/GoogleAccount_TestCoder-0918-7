@@ -1,1 +1,43 @@
-(src/FocusDirective.vue)
+```ruby
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+
+# Dependencies
+vendor/bundle/
+.bundle/
+*.gem
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ruby specific
+*.rbc
+capybara-*.html
+.rspec
+*.so
+.bundle
+vendor/bundle
+vendor/cache
+vendor/gems
+vendor/ruby
+*.gem
+*.rake
+```
