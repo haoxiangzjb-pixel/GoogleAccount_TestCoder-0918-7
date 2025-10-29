@@ -1,0 +1,3 @@
+User Structure:
+Name: John Doe
+Age: 30
