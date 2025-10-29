@@ -1,42 +1,36 @@
 ```
 # Compiled and build artifacts
-*.generated.h
-*.Build.cs
-*.cpp
-*.h
-*.obj
 *.o
-*.a
+*.obj
+*.ali
+*.o.1
+*.ali.1
 *.so
 *.dll
 *.exe
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+*.deps
+.deps/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories (if present)
+build/
+dist/
+target/
 ```
