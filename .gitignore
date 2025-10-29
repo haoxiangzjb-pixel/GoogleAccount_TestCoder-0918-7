@@ -1,67 +1,49 @@
 ```
-# Zig build artifacts and dependencies
-zig-linux-x86_64-0.13.0/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Data files
-*.dat
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Dependencies and build artifacts
-zig*/
-**/zig*/
-.zig-cache/
-zig-cache/
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Virtual environments (if any)
-venv/
-.venv/
-__pycache__/
-*.pyc
-
-# Node.js (if any)
-node_modules/
-
-# Rust (if any)
-target/
-
-# Go (if any)
-go.mod
-go.sum
-vendor/
-
-# Java (if any)
-*.class
-*.jar
-*.war
-*.ear
-*.war
-META-INF/
-
-# C/C++ (if any)
-*.o
-*.a
-*.so
-*.dll
-*.exe
-*.out
 
 # Compressed files
 *.zip
@@ -86,5 +68,4 @@ META-INF/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 ```
