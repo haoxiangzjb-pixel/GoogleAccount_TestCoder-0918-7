@@ -1,28 +1,7 @@
 ```
-# Lua-specific ignores
-*.lua.c
-*.luac
-.luacache
-
-# Dependencies
-?.rockspec
-lua_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
