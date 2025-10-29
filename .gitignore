@@ -1,46 +1,4 @@
-```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.merlin
-
-# Dependencies
-_dbuild/
-_build/
-.opam/
-esy.lock/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+```gitignore
+# XML files
+*.xml
 ```
