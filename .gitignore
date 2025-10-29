@@ -1,18 +1,21 @@
 ```
 # Compiled and build artifacts
+*.css
+*.js
+*.pyc
 *.o
 *.obj
-*.out
-build/
 dist/
+build/
+target/
 
 # Dependencies
-node_modules/
-venv/
 .venv/
+venv/
+node_modules/
 __pycache__/
-*.pyc
-*.pyo
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
