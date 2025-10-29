@@ -1,32 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
+# SQL query files (if they are generated/temporary)
+*.sql
 
-# Dependencies
-.gem/
-vendor/bundle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Ruby specific
-*.gem
-.bundle/
-.ruby-version
+# If this is a generated/temporary file, ignore it
+user_orders_join_query_*.sql
 ```
