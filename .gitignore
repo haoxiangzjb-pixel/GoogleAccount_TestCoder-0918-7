@@ -1,34 +1,42 @@
 ```
-# Docker
-docker-compose-*.yml
+# Configuration files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
@@ -36,17 +44,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
 
 # Compressed files
 *.zip
