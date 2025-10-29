@@ -1,26 +1,39 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
+*.pyc
+__pycache__/
 
 # Dependencies
-.rebar3/
-_erl_types/
-*.plt
+.venv/
+venv/
+pip-wheel-metadata/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swo
 
-# Erlang-specific
-ebin/
-deps/
-*.beam
-*.plt
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
