@@ -1,1 +1,17 @@
-Nothing needs to be ignored since the added files (bxZ8EhaLNV.html, hello_world.html) are HTML source files, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+# Dependencies
+deps/
+_build/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
