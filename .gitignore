@@ -1,7 +1,22 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Build artifacts
+*.groovy
+build/
+target/
 
-# If this is a generated/temporary file, ignore it
-user_orders_join_query_*.sql
+# Dependencies
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
