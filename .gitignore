@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'SnlSBgffaP.fs' appears to be a source code file (F# file) which should not be ignored.
+```
+# Kubernetes/YAML deployment files don't need special ignores
+# The added file nodejs-deployment.yaml is a source/config file
+# No build artifacts, dependencies, or temp files detected in changes
+```
