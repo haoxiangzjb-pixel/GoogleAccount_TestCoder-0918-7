@@ -5,10 +5,10 @@ __pycache__/
 *.o
 *.obj
 *.class
-*.exe
 *.dll
 *.so
 *.a
+*.exe
 *.out
 
 # Dependencies
@@ -44,6 +44,14 @@ build/
 target/
 .gradle/
 
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
 # Compressed files
 *.zip
 *.gz
@@ -67,4 +75,24 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Julia
+julia-*/
+
+# Zig
+zig*/
+
+# Image files (not ignored as they may be part of the project)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
 ```
