@@ -1,0 +1,55 @@
+/* Flexbox Grid Layout */
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+}
+
+.flex-item {
+  flex: 1 1 200px; /* Grow, shrink, with a base width of 200px */
+  min-height: 100px;
+  background-color: #3498db;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+  }
+  
+  .flex-item {
+    flex: 1 1 auto;
+  }
+}
+
+/* Equal height columns */
+.flex-container.equal-height {
+  align-items: stretch;
+}
+
+/* Center items */
+.flex-container.center-items {
+  justify-content: center;
+}
+
+/* Space between items */
+.flex-container.space-between {
+  justify-content: space-between;
+}
+
+/* Align items to top */
+.flex-container.align-top {
+  align-items: flex-start;
+}
+
+/* Align items to bottom */
+.flex-container.align-bottom {
+  align-items: flex-end;
+}
