@@ -1,29 +1,26 @@
 ```
-# Temp files
-*.tmp
-tmp*/
+# PHP compiled files
+*.php~
 
-# JavaScript build artifacts
-*.js.map
-*.min.js
-dist/
-build/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# Backup and swap files
+*.bak
 *.swp
 *.swo
 
-# System files
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.tmp
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
