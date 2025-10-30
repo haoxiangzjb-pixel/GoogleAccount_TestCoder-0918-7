@@ -1,5 +1,18 @@
-```bash
-# Temporary scripts generated at runtime
-memory_check_*.sh
-generate_random_memory_script.sh
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Generated files
+*-[a-z0-9]{8}-*.json
+*.js
 ```

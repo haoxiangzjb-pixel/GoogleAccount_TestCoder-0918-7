@@ -1,0 +1,14 @@
+[
+  {
+    "id": 3,
+    "name": "Carrot",
+    "category": "vegetable",
+    "price": 0.5
+  },
+  {
+    "id": 5,
+    "name": "Broccoli",
+    "category": "vegetable",
+    "price": 2
+  }
+]
