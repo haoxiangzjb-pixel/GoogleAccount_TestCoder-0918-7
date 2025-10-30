@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root id="nhncxtun" timestamp="2025-10-30T08:01:29.739603" version="1.0" source="auto-generated">
+    <item id="0tzhpwf4" timestamp="2025-10-30T08:01:29.739617" version="1.0" source="auto-generated">
+        <name id="2qz5iyim" timestamp="2025-10-30T08:01:29.739623" version="1.0" source="auto-generated">Produto A</name>
+        <value id="an442rvz" timestamp="2025-10-30T08:01:29.739627" version="1.0" source="auto-generated">100</value>
+    </item>
+    <item id="vo7zhucw" timestamp="2025-10-30T08:01:29.739631" version="1.0" source="auto-generated">
+        <name id="9czkvyyf" timestamp="2025-10-30T08:01:29.739635" version="1.0" source="auto-generated">Produto B</name>
+        <value id="wdd1ws1y" timestamp="2025-10-30T08:01:29.739638" version="1.0" source="auto-generated">200</value>
+    </item>
+</root>
