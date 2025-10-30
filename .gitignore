@@ -1,59 +1,120 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+# Compiled files
+*.csproj.user
+*.useros
+*.suo
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*_i.c
+*_p.c
+*.ncb
 *.obj
 *.exe
 *.dll
+*.lib
 *.so
 *.a
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
+*.o
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
 *.swp
 *.swo
 
-# Environment
+# Build artifacts
+bin/
+obj/
+out/
+dist/
+build/
+target/
+release/
+debug/
+x64/
+x86/
+arm64/
+arm/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+.env.*
+__pycache__/
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
 coverage/
 htmlcov/
-.coverage
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# Compressed files
+# Logs
+*.log
+*.out
+*.pid
+*.seed
+*.session
+user_secrets.json
+user_secrets.pfx
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+VolumeIcon.icns
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+*.userprefs
+*.tmproj
+nbproject/
+
+# Azure Functions
+local.settings.json
+host.json
+proxies.json
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+*.jar
 *.zip
+*.rar
 *.gz
 *.tar
 *.tgz
 *.bz2
 *.xz
 *.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
@@ -68,4 +129,18 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Test files
+*.test.js
+*.spec.js
+*.test.ts
+*.spec.ts
+*.test.py
+*.spec.py
+
+# Coverage
+coverage/
+.nyc_output/
+istanbul/
+.lcov
 ```
