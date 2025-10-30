@@ -1,45 +1,5 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-*.out
-*.bin
-*.obj
-*.o
-
-# Simulation and synthesis tools
-sim/
-build/
-target/
-*.pb
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-*.bak
-*~
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcda
-*.gcno
-
-# OS files
-.DS_Store
-Thumbs.db
+# Zig compiler distribution
+zig-linux-x86_64-*/
 ```
+zig.tar.xz
