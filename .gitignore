@@ -1,25 +1,22 @@
 ```
-# Temporary files
-*.tmp
-
-# Logs
-*.log
-
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Dependencies
 node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
