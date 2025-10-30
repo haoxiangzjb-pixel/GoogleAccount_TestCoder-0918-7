@@ -1,1 +1,13 @@
-.car_8884ddb4.dart
+```
+# Compiled and build artifacts
+*.plc
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```
