@@ -1,50 +1,46 @@
 ```
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
+# Model files
+*.pth
 
-# Dependencies
-.libs/
-lib/
-libs/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Build directories
-build/
-dist/
-target/
-
-# Gradle
-.gradle/
-.gradle/
-!gradle/
-gradle/
-
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Virtual environments
+venv/
+.venv/
+env/
 
 # Logs
 *.log
 
-# Environment
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# IDE files
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
+*.swp
+*.swo
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+
+# Build directories
+build/
+dist/
 ```
