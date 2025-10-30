@@ -1,33 +1,4 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-*.out
-*.obj
-*.o
-
-# Dependencies
-build/
-dist/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Simulation and synthesis tools
-*.vvp
-*.bin
-*.hex
-*.mif
-work/
-sim/
-synth/
+# Assembly files (build artifacts)
+*.asm
 ```
