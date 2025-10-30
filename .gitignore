@@ -1,35 +1,50 @@
 ```
-# Compiled and build artifacts
-*.csproj.user
-*.useros
-*.suo
-*.user
-*.aps
-*.ncb
-*.opt
-*.ilk
-*.iobj
-*.ipdb
+# Verilog/EDA tools
+*.vcd
+*.fst
+*.vvp
+*.bin
+*.hex
 *.obj
-*.o
-*.dll
-*.so
-*.dylib
 *.exe
 *.out
-*.lib
-*.a
+
+# Simulation and synthesis artifacts
+sim/
+sim_build/
+build/
+dist/
+*.log
+*.txt
+
+# Dependencies and build tools
+node_modules/
+venv/
+.venv/
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
-*.class
-*.jar
-*.war
-*.ear
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
-*.tmp
-*.log
+
+# System files
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -48,64 +63,4 @@
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.npm/
-.yarn/
-bower_components/
-julia-*/
-zig*/
-target/
-.gradle/
-.pip/
-.pipenv/
-.tox/
-.coverage
-coverage/
-htmlcov/
-dist/
-build/
-pkg/
-
-# Environment
-.env
-.env.local
-.env.*
-.envrc
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# System
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-*.nib
-*~
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
-*.tmp
-*.temp
-*.log
 ```
