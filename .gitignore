@@ -1,5 +1,5 @@
 ```
-# PowerShell temporary files
-*.ps1~
-*~
+# Configuration files
+*.yml
+*.yaml
 ```
