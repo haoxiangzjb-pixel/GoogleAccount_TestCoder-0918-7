@@ -1,6 +1,25 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.pp
+# Compiled Elixir files
+*.beam
+
+# Dependencies
+deps/
+_build/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
 ```
