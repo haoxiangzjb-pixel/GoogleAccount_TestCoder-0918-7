@@ -1,0 +1,5 @@
+Matemáticas: 85.5
+Ciencias: 92.0
+Historia: 78.5
+Literatura: 88.0
+Arte: 95.5
