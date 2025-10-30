@@ -1,25 +1,45 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.ali
-
-# Dependencies
-*.so
-*.dll
-*.a
-*.lib
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+*.out
+*.bin
+*.obj
+*.o
+
+# Simulation and synthesis tools
+sim/
+build/
+target/
+*.pb
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*~
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# OS files
 .DS_Store
 Thumbs.db
 ```
