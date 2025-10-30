@@ -1,0 +1,15 @@
+a: 1
+efficient: 1
+for: 1
+fun: 1
+in: 1
+is: 4
+language: 1
+perl: 4
+powerful: 1
+processing: 2
+programming: 2
+text: 2
+used: 1
+widely: 1
+with: 1
