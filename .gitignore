@@ -1,4 +1,27 @@
-```yaml
-# Config file for nginx deployment
-!nginx-deployment.yaml
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.out
+
+# Dependencies
+lib/
+obj/
+*.so
+*.dll
+*.exe
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
