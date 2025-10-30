@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes. The list contains only a single Swift source file (dNHK6NdpIT.swift), which is a source code file and should not be added to .gitignore.
+```
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+```
