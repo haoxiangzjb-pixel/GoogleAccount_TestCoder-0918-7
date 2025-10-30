@@ -1,4 +1,5 @@
 ```
-# GraphQL files
-*.graphql
+# Configuration files
+*.yml
+*.yaml
 ```
