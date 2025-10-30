@@ -1,37 +1,53 @@
 ```
-# Compiled and build artifacts
+# Zig compiler and related artifacts
+zig-*/
+!zig-*/README.md
+!zig-*/LICENSE
+!zig-*/doc/langref.html
+!zig-*/lib/c.zig
+!zig-*/lib/compiler/**
+!zig-*/lib/compiler_rt/**
+!zig-*/lib/docs/**
+!zig-*/lib/fuzzer/**
+!zig-*/lib/include/**
+!zig-*/lib/init/**
+!zig-*/lib/libc/**
+
+# Zig build artifacts
+zig-cache/
+zig-out/
+
+# Temporary and build files
+*.tmp
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
-*.a
-*.pyc
-__pycache__/
-*.class
 
-# Dependencies
+# Dependency directories
 node_modules/
 venv/
 .venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System/Environment files
+.DS_Store
+Thumbs.db
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
