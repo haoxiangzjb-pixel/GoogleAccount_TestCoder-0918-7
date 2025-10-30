@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing should be ignored based on the provided file changes. The added files (focusDirective.vue, to97zfwpx4ct.vue) are Vue component source files that should be tracked in version control.
