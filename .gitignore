@@ -1,16 +1,16 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files (if they follow common patterns)
-*.ini
+# GraphQL files
+*.graphql
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
 .vscode/
@@ -28,6 +28,10 @@ build/
 target/
 .gradle/
 
+# System files
+.DS_Store
+Thumbs.db
+
 # Compiled files
 *.pyc
 *.class
@@ -38,10 +42,6 @@ target/
 *.a
 *.obj
 *.out
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
