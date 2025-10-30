@@ -1,0 +1,3 @@
+Exceção capturada: RuntimeException
+Mensagem: Exceção simulada para demonstração
+Data/Hora: Thu Oct 30 17:24:18 UTC 2025
