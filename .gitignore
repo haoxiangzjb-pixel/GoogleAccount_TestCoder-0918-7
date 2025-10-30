@@ -1,10 +1,19 @@
 ```
-# Shader files (if these are compiled/binary)
-*.fs
-
-# Compiled and build artifacts
-*.o
-*.obj
+# Thrift generated files
+*.py
+*.js
+*.java
+*.go
+*.rb
+*.php
+*.pyc
+*.pyo
+*.class
+*.jar
+*.war
+*.so
+*.dll
+*.exe
 *.out
 
 # Dependencies
@@ -12,30 +21,28 @@ node_modules/
 venv/
 .venv/
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
+*.egg-info/
 build/
+dist/
 target/
 .gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
+*.swo
+*.tmp
 
-# Environment
+# System
+.DS_Store
+Thumbs.db
+*.log
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
