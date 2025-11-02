@@ -1,0 +1,51 @@
+# Makefile for C++ project
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+SRCDIR = src
+OBJDIR = obj
+BINDIR = bin
+TESTDIR = test
+
+# Find all source files in the src directory
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(OBJDIR)/%.o)
+TARGET = $(BINDIR)/main
+TEST_TARGET = $(BINDIR)/test
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Create directories if they don't exist
+$(OBJDIR):
+	mkdir -p $(OBJDIR)
+
+$(BINDIR):
+	mkdir -p $(BINDIR)
+
+# Compile source files into object files
+$(OBJDIR)/%.o: $(SRCDIR)/%.cpp | $(OBJDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Link object files into executable
+$(TARGET): $(OBJECTS) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) -o $(TARGET)
+
+# Test target (assumes test files exist)
+test: $(TEST_TARGET)
+	@echo "Running tests..."
+	./$(TEST_TARGET)
+
+# Create test executable (example)
+$(TEST_TARGET): $(OBJECTS) $(wildcard $(TESTDIR)/*.cpp) | $(BINDIR)
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(TESTDIR)/*.cpp -o $(TEST_TARGET)
+
+# Clean target
+clean:
+	rm -rf $(OBJDIR) $(BINDIR)
+	@echo "Build artifacts cleaned."
+
+# Phony targets
+.PHONY: all build test clean
