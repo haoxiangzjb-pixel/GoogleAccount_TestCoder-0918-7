@@ -1,8 +1,9 @@
 ```
-# SQL query files (if they contain sensitive data or are auto-generated)
-*.sql
+# Environment files
+.env
+.env.local
+*.env.*
 
-# If this is a temporary query file, you might want to ignore it
-# Otherwise, remove this line if the SQL file is part of the source code
-users_query_*.sql
+# JSON files (if they are temporary/config)
+*.json
 ```
