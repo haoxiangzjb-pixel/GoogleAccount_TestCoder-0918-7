@@ -1,8 +1,48 @@
 ```
-# SQL query files (if they contain sensitive data or are auto-generated)
-*.sql
+# Docker-related
+*.dockerfile
+Dockerfile
 
-# If this is a temporary query file, you might want to ignore it
-# Otherwise, remove this line if the SQL file is part of the source code
-users_query_*.sql
+# Temporary and build files
+*.tmp
+*.log
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
