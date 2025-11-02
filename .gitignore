@@ -1,8 +1,4 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# Logs
-*.log
+# Generated from file changes
+*.proto
 ```
