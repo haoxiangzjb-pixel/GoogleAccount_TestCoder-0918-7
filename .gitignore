@@ -1,29 +1,79 @@
 ```
-# Compiled files
-*.bas
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-# Backup and temp files
-*~
-*.tmp
-*.bak
-*.swp
-*.swo
+# Dependencies
+vendor/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.egg-info
+*.dist-info
+*.spec
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage.*
+.noserc
+.noseids
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Web specific
+*.min.js
+*.min.css
+public/build/
+web/assets/build/
+
+# Database
+*.db
+*.db-journal
+
+# Backup files
+*.bak
+*.backup
+*~
+```
+
+Wait, I need to reconsider this. The added files are just PHP files (`c27927f405140149.php`, `mysql_connect.php`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would require ignoring.
+
+```
+
 ```
