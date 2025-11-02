@@ -1,1 +1,1 @@
-Nothing should be ignored since the changes only include source code files (.py) and an image file (.jpg), with no build artifacts, dependencies, or temporary files present.
+Nothing should be ignored - the added files are all source code files (.py and .lua) which should be tracked in version control.
