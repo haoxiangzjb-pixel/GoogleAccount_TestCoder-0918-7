@@ -1,0 +1,3 @@
+from hello_4b2bae5afeec4fa895d5e459024cc751 import print_hello
+
+print_hello()
