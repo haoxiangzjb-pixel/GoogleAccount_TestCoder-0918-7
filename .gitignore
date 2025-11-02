@@ -1,6 +1,18 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+*.o
+*.obj
+
+# Dependencies
+node_modules/
+.pnpm/
+.yarn/
+yarn.lock
 
 # Logs and temp files
 *.log
@@ -10,5 +22,20 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-packages-microsoft-prod.deb
