@@ -1,4 +1,4 @@
 ```
-# VBA/Excel related files
-*.vba
+node_modules/
+package-lock.json
 ```
