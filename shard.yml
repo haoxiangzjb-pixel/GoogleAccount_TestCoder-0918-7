@@ -1,0 +1,25 @@
+name: random_crystal_app
+version: 0.1.0
+
+# This is the shard.yml file that manages Crystal dependencies
+# To add dependencies, list them under the 'dependencies' key
+
+dependencies:
+  # Example dependency (uncomment to use)
+  # some_dependency:
+  #   github: user/repo
+  #   version: ~> 1.0
+
+development_dependencies:
+  # Example development dependency
+  # spec-kemal:
+  #   github: user/spec-kemal
+
+executables:
+  - random_crystal_app_1762182215
+
+# Additional metadata
+authors:
+  - Your Name <your.email@example.com>
+description: |
+  A sample Crystal application demonstrating use of Shards package manager

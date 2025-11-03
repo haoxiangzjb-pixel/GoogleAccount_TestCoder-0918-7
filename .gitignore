@@ -1,31 +1,26 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Crystal build artifacts
+.libs/
+.crystal/
+spec_coverage/
 
 # Dependencies
-.venv/
-venv/
-pip-log.txt
-pipenv/
-requirements.txt.bak
+lib/
+ext/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # OS generated files
 .DS_Store
