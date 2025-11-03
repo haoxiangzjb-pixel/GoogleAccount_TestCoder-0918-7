@@ -1,4 +1,30 @@
 ```
-# Kubernetes config
-k8s-service-config-*.yaml
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+*.mod/
+*.o/
+*.exe/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
