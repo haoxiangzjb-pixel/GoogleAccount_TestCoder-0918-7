@@ -1,0 +1,3 @@
+Exceção capturada: Esta é uma exceção de exemplo!
+StackTrace:
+ExceptionAndFileWriter.main(ExceptionAndFileWriter.java:9)

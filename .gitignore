@@ -1,3 +1,22 @@
-(random_439e2528c6d9e7c7.pl is a Perl source file, which should not be ignored)
+```
+# Compiled files
+*.class
 
-(empty)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
