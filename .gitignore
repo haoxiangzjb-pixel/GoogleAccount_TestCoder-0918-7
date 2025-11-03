@@ -1,1 +1,3 @@
-Nothing should be ignored since the added files are only Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
+(check_memory.sh is a shell script file, which is source code and should not be ignored)
+
+# No files to ignore based on the change list
