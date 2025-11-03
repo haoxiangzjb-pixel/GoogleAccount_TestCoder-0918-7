@@ -1,17 +1,9 @@
 ```
-# Compiled and build artifacts
-*.pl~
-*.tmp
+# Configuration files
+*.ini
 
-# Logs and temp files
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
