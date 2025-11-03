@@ -1,7 +1,7 @@
 ```
 # Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
+*.ex
+compile_info_*.ex
+compiler_info_macro.ex
+test_macro_usage.ex
 ```
