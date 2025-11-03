@@ -1,10 +1,20 @@
 ```
-# XML files
-*.xml
+# Dependencies
+go.sum
 
-# Temp files
-*.tmp
-*.temp
+# Binaries
+*.exe
+*.dll
+*.so
+*.a
+*.o
+*.obj
+*.out
+
+# Build artifacts
+build/
+dist/
+target/
 
 # Logs
 *.log
@@ -17,26 +27,41 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
+.Python
 *.pyd
-
-# Build artifacts
-dist/
-build/
-target/
 *.so
-*.dll
-*.exe
-*.out
 
-# Compression files
+# Node.js
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Go
+*.test
+*.prof
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -59,8 +84,4 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
 ```
