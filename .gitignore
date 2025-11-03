@@ -1,44 +1,36 @@
-```
-# Environment and config files
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.pyc
+__pycache__/
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
 .env
 .env.local
-.env.*
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
+*.env.*
 node_modules/
 venv/
 .venv/
 .mypy_cache/
 .pytest_cache/
-
-# Build and distribution
 dist/
 build/
 target/
-.coverage
+.gradle/
+.vscode/
+.idea/
 coverage/
 htmlcov/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
+.coverage
 *.zip
 *.gz
 *.tar
@@ -61,4 +53,3 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
