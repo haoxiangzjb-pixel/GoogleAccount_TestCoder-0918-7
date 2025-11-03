@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The only added file is `HelloWorld.java`, which is a source code file and should not be ignored.
+(quadratic_formula.tex is a source file, so no ignores needed)
+
+(empty — output nothing)
