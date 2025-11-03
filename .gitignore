@@ -1,20 +1,8 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.exs
-*.zip
-compile_info_*.ex
+# R-specific files
+*.R
+Rplots.pdf
 
-# Dependencies
-elixir-precompiled.zip
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
+# Images (not ignored as they are part of the project)
+# scatter_plot.png - kept in version control
 ```
