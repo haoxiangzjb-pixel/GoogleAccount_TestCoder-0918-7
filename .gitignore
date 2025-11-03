@@ -1,4 +1,49 @@
 ```
-# SQL query files - assuming these are source files, not generated
-# No additional ignores needed as these appear to be source files
+# Compiled and build artifacts
+*.fs
+*.pyc
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+__pycache__/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Backup files
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
