@@ -1,23 +1,40 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
+# Julia installation
+julia-*/
+!julia-*.tar.gz
+
+# Binary libraries
+*.so
+*.so.*
+*.dll
+*.exe
 *.out
 
-# Dependencies
-vendor/
+# Data files
+*.dat
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Archives
+*.tar.gz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
