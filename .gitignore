@@ -1,17 +1,1 @@
-*.pyc
-__pycache__/
-dist/
-build/
-.venv/
-venv/
-node_modules/
-*.log
-*.tmp
-*.swp
-.env
-.env.local
-.vscode/
-.idea/
-swap_result_*.txt
-swap_template
-swap_template.cpp
+Nothing should be ignored based on the provided file changes. The added file `user_interface_12345.ts` is a TypeScript source file that should be tracked in version control.
