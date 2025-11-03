@@ -1,7 +1,21 @@
 ```
-# SQL query files (if they are generated/temporary)
-*.sql
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
 
-# If this is a generated/temporary file, ignore it
-user_orders_join_query_*.sql
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
 ```
+
+Wait, I need to reconsider. The files added are `.m` files which appear to be MATLAB source files, not build artifacts. MATLAB source files should not be ignored. Let me check again:
+
+The added files are `0AcLk7hsvy.m` and `sine_wave_script.m` - these are MATLAB source code files, which should be tracked in version control, not ignored.
+
+Output: (empty - no output)
