@@ -1,4 +1,4 @@
 ```
-# R build artifacts
-*.r
+# Configuration files
+*.json
 ```
