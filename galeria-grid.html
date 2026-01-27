@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Imagens com CSS Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            grid-auto-rows: 200px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            aspect-ratio: 1 / 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+            opacity: 0.9;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.7) 100%);
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-title {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+                gap: 10px;
+                padding: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <h1>Galeria de Imagens</h1>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image1/400/400" alt="Imagem 1">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Natureza</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image2/400/400" alt="Imagem 2">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Arquitetura</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image3/400/400" alt="Imagem 3">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Retrato</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image4/400/400" alt="Imagem 4">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Urbanismo</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image5/400/400" alt="Imagem 5">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Animais</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image6/400/400" alt="Imagem 6">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Viagem</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image7/400/400" alt="Imagem 7">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Flora</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image8/400/400" alt="Imagem 8">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Céu</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image9/400/400" alt="Imagem 9">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Costa</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image10/400/400" alt="Imagem 10">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Montanha</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image11/400/400" alt="Imagem 11">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Aurora</span>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos/seed/image12/400/400" alt="Imagem 12">
+                <div class="gallery-overlay">
+                    <span class="gallery-title">Deserto</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
