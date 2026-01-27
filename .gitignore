@@ -1,3 +1,1 @@
-```
-*.txt
-```
+Nothing should be ignored in this case. The added files (`xml_metadados.py` and `z8mzikbg.xml`) are source/config files and not build artifacts, dependencies, or temporary files.

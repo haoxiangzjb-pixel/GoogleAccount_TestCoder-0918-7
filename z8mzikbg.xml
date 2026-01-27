@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<root data_criacao="2026-01-28" versao="1.0">
+  <item id="1" nome="Produto A" categoria="Eletrônicos">Descrição do Produto A</item>
+  <item id="2" nome="Produto B" categoria="Livros">Descrição do Produto B</item>
+</root>
