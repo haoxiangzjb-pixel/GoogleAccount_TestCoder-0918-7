@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is `my_gen_server.erl`, which appears to be source code and should not be ignored.
+Nothing should be ignored since only a single Ada source file (.adb) was added without any build artifacts, dependencies, or temporary files.
