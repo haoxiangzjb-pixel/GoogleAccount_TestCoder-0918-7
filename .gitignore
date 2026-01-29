@@ -1,38 +1,56 @@
-```r
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.Rda
-*.rds
-*.rda
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Environment and cache
-.Rprofile
-.Renviron
-.Rbuildignore
-*.so
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
+*.obj
+*.class
+*.exe
 *.dll
-*.dylib
+*.so
+*.a
+*.out
 
-# Data analysis outputs
-*.csv.bak
-*.xlsx.bak
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
-# Package management
-.packrat/
-renv/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
-```
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
