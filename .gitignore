@@ -1,4 +1,4 @@
 ```
-# Build system files
-makefile_*
+# Protocol buffer files
+*.proto
 ```
