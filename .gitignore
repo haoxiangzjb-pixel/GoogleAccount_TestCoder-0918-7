@@ -1,4 +1,1 @@
-```
-# Build system
-*.groovy
-```
+Nothing should be ignored in this case. The added file `circle_area_92b52cb6a3e391d9.f90` is a source code file (.f90 is a Fortran source file extension), and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
