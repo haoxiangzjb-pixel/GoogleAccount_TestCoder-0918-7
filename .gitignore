@@ -1,5 +1,38 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Julia build artifacts
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.lib
+
+# General Julia directories
+.julia/
+
+# Build and distribution
+build/
+dist/
+lib/
+deps/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
