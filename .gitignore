@@ -1,1 +1,40 @@
-Nothing should be ignored since only a single Ada source file (.adb) was added without any build artifacts, dependencies, or temporary files.
+```
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+.bundle/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Build artifacts
+*.o
+*.obj
+*.out
+*.so
+*.a
+*.dylib
+
+# Logs
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+```
