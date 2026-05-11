@@ -1,5 +1,49 @@
-(image_processor.py is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```python
+# Executables
+*.exe
+*.dll
+*.so
+*.a
 
+# Dependencies
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build systems
+build/
+dist/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
