@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The only added file is `FilterStrings.kt` which is a Kotlin source file and should not be ignored. The current `.gitignore` content is empty, so no modifications are needed.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.zig-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg-info/
+```
