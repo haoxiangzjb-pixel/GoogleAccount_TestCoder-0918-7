@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 999.99,
+    "categoria": "Electrónica",
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico",
+    "precio": 89.99,
+    "categoria": "Accesorios",
+    "stock": 120
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 27 pulgadas",
+    "precio": 349.99,
+    "categoria": "Electrónica",
+    "stock": 35
+  },
+  {
+    "id": 4,
+    "nombre": "Ratón Inalámbrico",
+    "precio": 29.99,
+    "categoria": "Accesorios",
+    "stock": 200
+  },
+  {
+    "id": 5,
+    "nombre": "Auriculares Bluetooth",
+    "precio": 79.99,
+    "categoria": "Audio",
+    "stock": 85
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Gaming",
+    "precio": 1299.99,
+    "categoria": "Electrónica",
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado Mecánico",
+    "precio": 89.50,
+    "categoria": "Accesorios",
+    "stock": 42
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor 27 pulgadas",
+    "precio": 349.00,
+    "categoria": "Electrónica",
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "nombre": "Ratón Inalámbrico",
+    "precio": 45.99,
+    "categoria": "Accesorios",
+    "stock": 60
+  },
+  {
+    "id": 5,
+    "nombre": "Silla Ergonómica",
+    "precio": 259.00,
+    "categoria": "Mobiliario",
+    "stock": 12
+  }
+]
