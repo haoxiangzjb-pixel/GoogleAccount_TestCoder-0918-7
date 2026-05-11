@@ -1,39 +1,32 @@
 ```
-# Compiled and build artifacts
+# Compiled and binary files
+*.class
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-build/
-dist/
-*.dylib
-*.lib
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution archives
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.zip
-*.gz
-*.7z
+# Build artifacts
+dist/
+build/
+target/
 ```
