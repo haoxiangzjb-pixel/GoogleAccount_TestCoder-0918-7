@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added file `filtered_list_0082ce25.vue` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.pl~
+
+# Backup and swap files
+*~
+*.bak
+*.swp
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
