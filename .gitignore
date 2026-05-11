@@ -1,33 +1,26 @@
-```elixir
-# Elixir specific
-*.beam
-*.ez
-ebin/
-_build/
-cover/
-erl_crash.dump
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-deps/
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
