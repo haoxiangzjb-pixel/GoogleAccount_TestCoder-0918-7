@@ -1,5 +1,32 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Compiled and binary files
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.lib
+*.dll
+*.so
+*.exe
+
+# Dependencies and build directories
+build/
+dist/
+*.f90~
+*.mod~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
