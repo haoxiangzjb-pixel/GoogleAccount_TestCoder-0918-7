@@ -1,24 +1,17 @@
 ```
-# Database files
-*.sql
-
-# Environment variables
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
 # Temporary files
 *.tmp
 *.temp
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Log files
+*.log
 
-# Editors
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -27,38 +20,36 @@ Thumbs.db
 # Dependencies
 node_modules/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
+*.egg-info/
 .venv/
-.ENV
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
+venv/
+.pytest_cache/
+.mypy_cache/
 
 # Build artifacts
-dist/
 build/
-*.out
+dist/
+target/
+*.pyc
+*.class
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.o
-*.obj
-*.class
+*.out
 
-# Testing
-.coverage
-htmlcov/
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
 coverage/
-.pytest_cache/
-.mypy_cache/
+htmlcov/
+.coverage
 
-# Compression
+# Compressed files
 *.zip
 *.gz
 *.tar
