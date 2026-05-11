@@ -1,18 +1,31 @@
 ```
 # Compiled and build artifacts
-*.thrift~
+*.fsproj.binlog
+*.fsproj.user
+*.dll
+*.exe
+*.pdb
+*.cache
+*.bin/
+
+# Dependencies
+packages/
+.nuget/
+obj/
+bin/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+*.temp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vs/
+.vshost.exe
+.userprefs
 ```
