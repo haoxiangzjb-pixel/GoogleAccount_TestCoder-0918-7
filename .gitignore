@@ -1,3 +1,648 @@
-```go
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-```
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Backup files
+*~
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Spotlight-V100
+.Trashes
+lost+found
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# IDE specific
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Go
+*.out
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+
+# Rust
+Cargo.lock
+target/
+
+# Julia
+.julia/
+*.ji
+
+# Zig
+zig-cache/
+zig-out/
+
+# .NET
+bin/
+obj/
+*.sln
+*.csproj.user
+
+# Docker
+.dockerignore
+docker-compose*.yml
+
+# Git
+.git/
+
+# Configuration
+config/
+
+# Cache directories
+.cache/
+*/cache/
+
+# Lock files
+package-lock.json
+composer.lock
+Gemfile.lock
+Pipfile.lock
+poetry.lock
+
+# Documentation
+docs/_build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.crt
+*.cert
+
+# User-specific
+*.user
+*.userprefs
+
+# Backup & swap files
+*~
+*#
+*.bak
+*.backup
+*.swp
+*.swo
+
+# Log files
+*.log
+logs/
+*.out
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Debug log from restart 0.0
+restart.log
+
+# Temporary folders
+tmp/
+temp/
+
+# Generated files
+gen/
+generated/
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+
+# Next.js build output
+.next/
+
+# Nuxt.js build / generate output
+.nuxt/
+dist/
+
+# Gatsby files
+.cache/
+public/
+
+# Vue.js
+.vuepress/dist
+.vuepress/.cache
+
+# React Native
+node_modules
+react-native
+React-Native
+android/app/build/
+ios/build/
+
+# Ionic Framework
+ionic/www/
+
+# Cordova
+platforms/
+plugins/
+
+# Electron
+electron/renderer.js
+electron/main.js
+
+# Webpack
+webpack.config.js
+webpack.config.babel.js
+webpack.config.dev.js
+webpack.config.prod.js
+webpack.config.test.js
+webpack.mix.js
+webpack.common.js
+webpack.dev.js
+webpack.prod.js
+webpack.dll.js
+webpack.base.js
+webpack.config.dev.babel.js
+webpack.config.prod.babel.js
+webpack.config.server.js
+webpack.config.client.js
+webpack.server.js
+webpack.client.js
+
+# Babel
+.babelrc
+babel.config.js
+
+# ESLint
+.eslintcache
+.eslintignore
+
+# Prettier
+.prettierrc
+prettier.config.js
+.prettierignore
+
+# Jest
+.jestrc
+jest.config.js
+jest.setup.js
+jest.teardown.js
+
+# TypeScript
+.tsbuildinfo
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# CoffeeScript
+.coffee_history
+
+# Phoenix
+deps/
+*.ez
+.erlang.cookie
+
+# Erlang/Elixir
+.erlang.cookie
+.rebar
+.rebar3
+ebin/
+priv/
+
+# Haskell
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+*.prof
+*.aux
+*.hp
+*.eventlog
+.stack-work/
+
+# Elm
+elm-stuff/
+**/ elm-stuff
+
+# PureScript
+.output/
+spago.dhall
+.spago/
+
+# Clojure
+target/
+*.class
+*.clj-kondo
+
+# Puppet
+spec/fixtures/
+pkg/
+*.msg
+.rubocop.yml
+appveyor.yml
+circle.yml
+.travis.yml
+.codeclimate.yml
+.codacy.yml
+.shipit.yml
+.reviewboardrc
+.rultor.yml
+.scrutinizer.yml
+.semaphore/semaphore.yml
+.drone.yml
+.snapcraft.yaml
+.codecov.yml
+.jenkins.yml
+.gitlab-ci.yml
+.teamcity/
+.tc.json
+.tc.settings.json
+
+# Ansible
+.retry
+.vagrant/
+.vagrant/
+.vagrant.d/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfvars
+*.tfplan
+*.tfstate.backup
+
+# Vagrant
+.vagrant/
+.vagrant/
+.vagrant.d/
+
+# Chef
+.chef/
+chef/cache/
+chef/casefiles/
+chef/config/
+chef/data_bags/
+chef/environments/
+chef/nodes/
+chef/organizations/
+chef/roles/
+chef/users/
+chef/validators/
+chef/clients/
+chef/cookbooks/
+chef/site-cookbooks/
+chef/data_bags/
+chef/encrypted_data_bag_secret
+chef/keys/
+chef/trusted_certs/
+chef/validation.pem
+chef/client.pem
+chef/server.pem
+chef/webui_priv.pem
+chef/webui_pub.pem
+chef/rabbitmq_password
+chef/chef-server-webui
+chef/chef-server-api
+chef/chef-expander
+chef/chef-solr
+chef/solr
+chef/apache2/
+chef/nginx/
+chef/passenger/
+chef/opscode-account/
+chef/opscode-certificate/
+chef/opscode-chef-mover/
+chef/opscode-expander/
+chef/opscode-reporting/
+chef/opscode-solr/
+chef/opscode-webui/
+chef/opscode-www/
+chef/opscode-push-jobs-server/
+chef/opscode-push-jobs-client/
+chef/opscode-manage/
+chef/private-chef/
+chef/oc-chef-pedant/
+chef/erchef/
+chef/bookshelf/
+chef/oc_id/
+chef/opscode-omnibus/
+chef/omnibus/
+chef/omnibus-build/
+chef/omnibus-ruby/
+chef/omnibus-software/
+chef/omnibus-toolchain/
+chef/omnibus-test/
+chef/omnibus-vendor/
+chef/omnibus-wrapper/
+chef/omnibus-config/
+chef/omnibus-overrides/
+chef/omnibus-cookbook/
+chef/omnibus-project/
+chef/omnibus-software/
+chef/omnibus-toolchain/
+chef/omnibus-test/
+chef/omnibus-vendor/
+chef/omnibus-wrapper/
+chef/omnibus-config/
+chef/omnibus-overrides/
+chef/omnibus-cookbook/
+chef/omnibus-project/
+chef/omnibus-software/
+chef/omnibus-toolchain/
+chef/omnibus-test/
+chef/omnibus-vendor/
+chef/omnibus-wrapper/
+chef/omnibus-config/
+chef/omnibus-overrides/
+chef/omnibus-cookbook/
+chef/omnibus-project/
+
+# Puppet
+spec/fixtures/
+pkg/
+*.msg
+.rubocop.yml
+appveyor.yml
+circle.yml
+.travis.yml
+.codeclimate.yml
+.codacy.yml
+.shipit.yml
+.reviewboardrc
+.rultor.yml
+.scrutinizer.yml
+.semaphore/semaphore.yml
+.drone.yml
+.snapcraft.yaml
+.codecov.yml
+.jenkins.yml
+.gitlab-ci.yml
+.teamcity/
+.tc.json
+.tc.settings.json
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/
+
+# SBT
+target/
+lib_managed/
+src_managed/
+project_target/
+*.sbt
+*.sbt.*
+*.lock
+*.ivy
+*.ivy.cache
+*.ivy.jar
+*.ivy.xml
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+*.ivysettings.xml
+*.ivysettings.*
+*.ivydeps.xml
+*.ivydeps.*
+*.ivy.lock
+*.ivy.lock.*
+*.ivy.cache
+*.ivy.cache.*
+*.ivy.jar
+*.ivy.jar.*
+*.ivy.xml
+*.ivy.xml.*
+......
