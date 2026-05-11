@@ -1,3 +1,1 @@
-```
-*.txt
-```
+Nothing needs to be added to the .gitignore file based on the provided changes. The addition of 'get_processes.ps1' is a PowerShell script file, which is typically source code that should be tracked in version control. No compiled artifacts, temporary files, or other items that should be ignored are present in the change list.
