@@ -1,1 +1,1 @@
-(groovy_interpolation.groovy is a source file, so no need to add anything to .gitignore)
+Nothing should be ignored in this case, as only Python source files (.py) were added and there are no build artifacts, dependencies, or temporary files in the changes.
