@@ -1,15 +1,52 @@
 ```
-# PowerShell temporary files
-*.tmp
-*.temp
-*.log
+# Lua compiled files
+*.lua.c
+*.luac
+*.out
 
-# System files
-Thumbs.db
-.DS_Store
+# Build artifacts
+build/
+dist/
 
-# Environment variables
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
 ```
