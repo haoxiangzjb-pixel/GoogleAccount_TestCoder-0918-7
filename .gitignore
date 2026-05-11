@@ -1,43 +1,32 @@
 ```
-# Environment variables
-.env
-.env.local
-.env.*
-
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.py~
-*.py.class
-
-# Build artifacts
-dist/
-build/
-*.so
-*.dll
-*.dylib
-*.exe
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.venv/
-venv/
-.env/
-node_modules/
+.jvm/
+.libs/
+.project
+.classpath
+.settings/
 
-# OS generated files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 
@@ -46,9 +35,43 @@ coverage/
 htmlcov/
 .coverage
 
-# Test and cache directories
-.mypy_cache/
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
 .pytest_cache/
-.nyc_output/
-coverage/
+.mypy_cache/
+
+# Scala specific
+lib_managed/
+src_managed/
+target/
+**/target/
+*.tasty
+*.jar
+*.class
+!*.scala
+
+# Temporary files
+*.tmp
+*~
+.#*
+%*
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
