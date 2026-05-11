@@ -1,4 +1,4 @@
 ```
-# Docker
-docker-compose-*.yml
+# API response cache files
+api_response_*.json
 ```
