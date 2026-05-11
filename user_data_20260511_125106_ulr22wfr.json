@@ -1,0 +1,13 @@
+{
+    "user_info": {
+        "nome": "João Silva",
+        "email": "joao.silva@email.com",
+        "idade": 30,
+        "cidade": "São Paulo",
+        "ativo": true
+    },
+    "metadata": {
+        "created_at": "2026-05-11T12:51:06.697014",
+        "version": "1.0"
+    }
+}
