@@ -1,0 +1,38 @@
+{
+  "status": "success",
+  "code": 200,
+  "message": "Data retrieved successfully",
+  "data": {
+    "users": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice@example.com",
+        "role": "admin",
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob@example.com",
+        "role": "user",
+        "active": true
+      },
+      {
+        "id": 3,
+        "name": "Charlie Brown",
+        "email": "charlie@example.com",
+        "role": "user",
+        "active": false
+      }
+    ],
+    "pagination": {
+      "current_page": 1,
+      "total_pages": 5,
+      "per_page": 3,
+      "total_items": 15
+    }
+  },
+  "timestamp": "2024-06-15T10:30:45Z",
+  "request_id": "req_9f8e7d6c5b4a3"
+}
