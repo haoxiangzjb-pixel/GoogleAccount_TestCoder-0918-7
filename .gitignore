@@ -1,4 +1,1 @@
-```
-# Terraform files
-*.tf
-```
+Nothing should be ignored based on the provided file changes. The only added file is `FilterStrings.kt` which is a Kotlin source file and should not be ignored. The current `.gitignore` content is empty, so no modifications are needed.
