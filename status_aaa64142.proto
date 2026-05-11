@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package status;
+
+// StatusCode 表示状态码的枚举定义
+enum StatusCode {
+  STATUS_CODE_UNSPECIFIED = 0;  // 未指定状态
+  STATUS_CODE_OK = 1;           // 成功
+  STATUS_CODE_ERROR = 2;        // 错误
+  STATUS_CODE_NOT_FOUND = 3;    // 未找到
+  STATUS_CODE_INVALID_ARGUMENT = 4;  // 无效参数
+  STATUS_CODE_PERMISSION_DENIED = 5; // 权限被拒绝
+  STATUS_CODE_TIMEOUT = 6;      // 超时
+  STATUS_CODE_INTERNAL_ERROR = 7; // 内部错误
+}
